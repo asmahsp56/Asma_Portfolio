@@ -7,7 +7,7 @@
   /* ---- Typing role animation ---- */
   const typerEl = document.getElementById('roleTyper');
   if (typerEl) {
-    const roles = ['AI/ML Engineer', 'Machine Learning Engineer', 'Full-Stack Developer', 'Android Developer'];
+    const roles = ['AI Engineer', 'ML Engineer', 'Full-Stack Developer', 'Android Developer'];
     const textSpan = document.createElement('span');
     const cursor = document.createElement('span');
     cursor.className = 'cursor';
