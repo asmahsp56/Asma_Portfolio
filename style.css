@@ -511,4 +511,13 @@ footer{
     object-fit: contain;
     border-radius: 12px;
 }
+.expense-tracker-image {
+    display: block;
+    width: 90%;
+    max-width: 850px;
+    height: auto;
+    margin: 30px auto;
+    object-fit: contain;
+    border-radius: 12px;
+}
 
