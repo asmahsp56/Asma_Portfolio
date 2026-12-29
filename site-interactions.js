@@ -7,7 +7,7 @@
   /* ---- Typing role animation ---- */
   const typerEl = document.getElementById('roleTyper');
   if (typerEl) {
-    const roles = ['AI Engineer', 'ML Engineer', 'Full-Stack Developer', 'Android Developer'];
+    const roles = ['Artificial Intelligence', 'Machine Learning', 'Computer Vision', 'Intelligent Systems'];
     const textSpan = document.createElement('span');
     const cursor = document.createElement('span');
     cursor.className = 'cursor';
@@ -82,6 +82,185 @@
       identityUniverse.style.setProperty('--identity-network-x', '0px');
       identityUniverse.style.setProperty('--identity-network-y', '0px');
     }, { passive: true });
+  }
+
+  /* ---- Research universe focus panel ---- */
+  const researchNodes = [...document.querySelectorAll('[data-research-focus]')];
+  const researchTitle = document.getElementById('research-insight-title');
+  const researchStatus = document.getElementById('research-insight-status');
+  const researchCopy = document.getElementById('research-insight-copy');
+  const researchLink = document.getElementById('research-insight-link');
+  if (researchNodes.length && researchTitle && researchStatus && researchCopy && researchLink) {
+    researchNodes.forEach((node) => {
+      node.addEventListener('click', () => {
+        researchNodes.forEach((item) => {
+          const selected = item === node;
+          item.classList.toggle('is-active', selected);
+          item.setAttribute('aria-pressed', String(selected));
+        });
+        researchTitle.textContent = node.dataset.researchTitle;
+        researchStatus.textContent = node.dataset.researchStatus;
+        researchCopy.textContent = node.dataset.researchCopy;
+        researchLink.href = node.dataset.researchLink;
+        researchLink.firstChild.textContent = node.dataset.researchLinkLabel;
+      });
+    });
+  }
+
+  /* ---- Project Autopsy case study selector ---- */
+  const caseButtons = [...document.querySelectorAll('[data-project-case]')];
+  const casePanel = document.getElementById('autopsy-case');
+  if (caseButtons.length && casePanel) {
+    const caseData = {
+      'smart-navigation': {
+        number: 'CASE FILE / 01',
+        category: 'COLLABORATIVE FINAL YEAR PROJECT',
+        title: 'Smart Navigation System for Visually Impaired',
+        problem: 'Assistive navigation needs to help a person understand nearby obstacles and move with timely guidance.',
+        contribution: 'This was a collaborative Final Year Project. The available portfolio does not enumerate Asma’s individual tasks.',
+        approach: 'An Android application combines GPS guidance with YOLOv8-based object detection, TensorFlow Lite, OpenCV, and voice feedback.',
+        challenge: 'The project page documents converting the YOLOv8 model to TensorFlow Lite for mobile inference. It does not publish measured accuracy or latency.',
+        links: [['Read project notes', 'smart_navigation.html'], ['Source repository', 'https://github.com/asmahsp56/smart-navigation-for-visually-impaired']]
+      },
+      'smart-study': {
+        number: 'CASE FILE / 02',
+        category: 'AI-ASSISTED LEARNING APPLICATION',
+        title: 'Smart Study Assistant',
+        problem: 'The project is designed to help students work with uploaded study materials through summaries, quizzes, and career guidance.',
+        contribution: 'The portfolio describes the application but does not itemize Asma’s individual implementation tasks.',
+        approach: 'A Flask application extracts PDF, DOCX, and TXT content and uses Google FLAN-T5 Base via Transformers for study features.',
+        challenge: 'The project page documents handling multiple document formats and connecting quiz scoring to the interface; it publishes no benchmark scores.',
+        links: [['Read project notes', 'smart_study_assistant.html'], ['Source repository', 'https://github.com/asmahsp56/smart_study_assistant']]
+      },
+      'js-feeds': {
+        number: 'CASE FILE / 03',
+        category: 'LIVE BUSINESS WEBSITE',
+        title: 'JS Feeds & Fodders',
+        problem: 'A livestock nutrition business needed a digital way to present its products and customer ordering options.',
+        contribution: 'This is listed as Asma’s website project; the available portfolio does not break down individual frontend or backend responsibilities.',
+        approach: 'The live site presents product browsing, inquiries, online ordering, cart and checkout, order tracking, and WhatsApp ordering.',
+        challenge: 'No verified implementation challenge or measured business outcome is documented here.',
+        links: [['Open live website', 'https://drabdulbasitjs.com/'], ['Source repository', 'https://github.com/asmahsp56/JS-Silage-and-Wanda-factory-hasilpur']]
+      },
+      'text-detection': {
+        number: 'CASE FILE / 04',
+        category: 'OCR / COMPUTER VISION',
+        title: 'Handwritten Text Detection',
+        problem: 'The application extracts handwritten text from user-provided images.',
+        contribution: 'The portfolio documents the project stack and workflow, but does not specify individual task ownership.',
+        approach: 'Python, OpenCV, EasyOCR, and Flask are used to process images and return extracted text.',
+        challenge: 'The project page describes preprocessing low-quality images with grayscale conversion, thresholding, and noise removal; no OCR score is published.',
+        links: [['Read project notes', 'text_detection.html'], ['Source repository', 'https://github.com/asmahsp56/Handwritten-Text-Detection-from-Images']]
+      },
+      iris: {
+        number: 'CASE FILE / 05',
+        category: 'SUPERVISED MACHINE LEARNING',
+        title: 'Iris Flower Classification',
+        problem: 'A supervised model classifies Iris flower species from the dataset’s features.',
+        contribution: 'The portfolio lists the model and tools but does not specify individual task ownership or publish a numeric evaluation result.',
+        approach: 'The project uses Python, Scikit-learn, and Pandas for classification and data handling.',
+        challenge: 'The project notes describe model selection and generalization as considerations; no accuracy value is asserted in this case study.',
+        links: [['Read project notes', 'iris_flower.html'], ['Source repository', 'https://github.com/asmahsp56/Iris_flower_classification']]
+      },
+      weather: {
+        number: 'CASE FILE / 06',
+        category: 'FLASK / REST API',
+        title: 'Weather Forecast Application',
+        problem: 'Users can request current weather information for a city.',
+        contribution: 'The available portfolio describes the application but does not itemize individual implementation tasks.',
+        approach: 'A Flask web application requests weather data from the OpenWeather API and displays conditions and measurements.',
+        challenge: 'The project description includes invalid-city handling. No uptime, coverage, or forecast accuracy claims are made.',
+        links: [['Read project notes', 'weather_app.html'], ['Source repository', 'https://github.com/asmahsp56/Weather_Application']]
+      },
+      expense: {
+        number: 'CASE FILE / 07',
+        category: 'ANDROID / SQLITE',
+        title: 'Expense Tracker Mobile App',
+        problem: 'A mobile app for recording everyday expenses and reviewing spending.',
+        contribution: 'The portfolio describes the project and stack but does not enumerate individual tasks.',
+        approach: 'The Android application is built with Kotlin and SQLite for local transaction data.',
+        challenge: 'The project page identifies transaction management and consistent local storage as design concerns; no financial outcomes are claimed.',
+        links: [['Read project notes', 'expense_tracker.html'], ['Source repository', 'https://github.com/asmahsp56/Expense_Tracker-Mobile-App']]
+      }
+    };
+
+    caseButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        const selectedCase = caseData[button.dataset.projectCase];
+        if (!selectedCase) return;
+        caseButtons.forEach((item) => {
+          const selected = item === button;
+          item.classList.toggle('is-active', selected);
+          item.setAttribute('aria-pressed', String(selected));
+        });
+        document.getElementById('autopsy-case-number').textContent = selectedCase.number;
+        document.getElementById('autopsy-case-category').textContent = selectedCase.category;
+        document.getElementById('autopsy-case-title').textContent = selectedCase.title;
+        document.getElementById('autopsy-problem').textContent = selectedCase.problem;
+        document.getElementById('autopsy-contribution').textContent = selectedCase.contribution;
+        document.getElementById('autopsy-approach').textContent = selectedCase.approach;
+        document.getElementById('autopsy-challenge').textContent = selectedCase.challenge;
+
+        const evidence = document.getElementById('autopsy-evidence');
+        evidence.replaceChildren(...selectedCase.links.map(([label, href]) => {
+          const link = document.createElement('a');
+          const external = /^https:\/\//i.test(href);
+          link.href = href;
+          link.textContent = `${label} ↗`;
+          if (external) {
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+          }
+          return link;
+        }));
+      });
+    });
+  }
+
+  /* ---- Local-only computer vision lab prototype ---- */
+  const labInput = document.getElementById('lab-image-input');
+  const labPreview = document.getElementById('lab-image-preview');
+  const labPlaceholder = document.getElementById('lab-placeholder');
+  const labStatus = document.getElementById('lab-status');
+  const labClear = document.getElementById('lab-clear-image');
+  if (labInput && labPreview && labPlaceholder && labStatus && labClear) {
+    let previewUrl = '';
+
+    function clearLabImage(message) {
+      if (previewUrl) URL.revokeObjectURL(previewUrl);
+      previewUrl = '';
+      labInput.value = '';
+      labPreview.removeAttribute('src');
+      labPreview.hidden = true;
+      labPlaceholder.hidden = false;
+      labClear.disabled = true;
+      labStatus.textContent = message;
+    }
+
+    labInput.addEventListener('change', () => {
+      const file = labInput.files && labInput.files[0];
+      if (!file) return;
+      if (!['image/png', 'image/jpeg', 'image/webp'].includes(file.type)) {
+        clearLabImage('Choose a PNG, JPEG, or WebP image. The file was not loaded.');
+        return;
+      }
+      if (file.size > 10 * 1024 * 1024) {
+        clearLabImage('That image exceeds the 10 MB limit. Choose a smaller file.');
+        return;
+      }
+      if (previewUrl) URL.revokeObjectURL(previewUrl);
+      previewUrl = URL.createObjectURL(file);
+      labPreview.src = previewUrl;
+      labPreview.hidden = false;
+      labPlaceholder.hidden = true;
+      labClear.disabled = false;
+      labStatus.textContent = `${file.name} · ${(file.size / (1024 * 1024)).toFixed(2)} MB · local preview only; no model inference ran.`;
+    });
+
+    labClear.addEventListener('click', () => clearLabImage('Image cleared. No AI inference will run.'));
+    window.addEventListener('pagehide', () => {
+      if (previewUrl) URL.revokeObjectURL(previewUrl);
+    }, { once: true });
   }
 
   /* ---- Scroll reveal for sections & cards ---- */
