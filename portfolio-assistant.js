@@ -4,20 +4,20 @@
   const liveMode = endpoint.length > 0;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const portfolioContext = {
-    education: 'Asma Ahmad is a Computer Science graduate. No institution or graduation year is listed.',
+    education: 'Asma Ahmad holds a BS in Computer Science from the University of the Punjab, Lahore. A graduation year is not listed.',
     skills: 'Programming: Python, C, C++, C#, Kotlin. AI/ML: Artificial Intelligence, Machine Learning, Deep Learning, TensorFlow, PyTorch, Scikit-learn, Pandas. Computer Vision: Computer Vision, OpenCV, YOLOv8, OCR, Image Processing. Web & Application Development: HTML5, CSS3, JavaScript, Flask, APIs, REST APIs, Web Applications, Mobile Applications, Enterprise Application Development, Android Studio, Unity, XR Interaction Development, AR/VR Development. Generative AI & NLP: Generative AI, Natural Language Processing, Large Language Models, Transformers, Hugging Face, RAG, AI Agents, Google FLAN-T5. Databases & Development Tools: SQL, MySQL, MongoDB, Git, GitHub, Postman, VS Code, PyCharm.',
-    research: 'Asma lists interests in Artificial Intelligence, Machine Learning, Computer Vision, Industrial Defect Detection, and Intelligent Systems.',
+    research: 'Established interests include Artificial Intelligence, Machine Learning, Computer Vision, Industrial Defect Detection, and Intelligent Systems. Exploratory directions include lightweight and embedded vision, visual localization, 3D spatial intelligence, and multimodal fusion; these are interests, not completed research.',
     projects: [
       'JS Feeds & Fodders Business Website: live website for a veterinary-led livestock nutrition business in Hasilpur, featuring product browsing, inquiries, online ordering, cart and checkout, order tracking, and WhatsApp ordering. The business describes Pakistan-wide supply and UAE export availability.',
       'Smart Study Assistant: Flask educational app that summarizes study material, generates MCQs, and provides AI-assisted career guidance using Google FLAN-T5.',
-      'Smart Navigation System for Visually Impaired: Android app using YOLOv8, TensorFlow Lite, OpenCV, and voice guidance for real-time obstacle detection.',
+      'Smart Navigation System for Visually Impaired: a collaborative Final Year Project for an Android app combining GPS guidance, YOLOv8-based object detection, TensorFlow Lite, OpenCV, and voice guidance. The portfolio does not enumerate Asma’s individual tasks.',
       'Handwritten Text Detection: Python, OpenCV, EasyOCR, and Flask application for extracting handwritten text from images.',
       'Weather Forecast Application: Flask application using OpenWeather API for current weather data.',
       'Expense Tracker Mobile App: Kotlin/Android application with SQLite for recording expenses and reviewing spending.',
       'Iris Flower Classification: Scikit-learn supervised classification project using the Iris dataset.',
       'Additional Android applications include Sports Registration System, Daily Quotes App, Text Detection App, and UI/UX practice projects.'
     ],
-    contact: 'Email: asmahsp56@gmail.com. LinkedIn: linkedin.com/in/asma-ahmad-cs. GitHub: github.com/asmahsp56. WhatsApp: wa.me/923202630070.',
+    contact: 'Email: asmaahmadcsf22@gmail.com. LinkedIn: linkedin.com/in/asma-ahmad-cs. GitHub: github.com/asmahsp56. WhatsApp: wa.me/923202630070.',
     experience: 'The portfolio documents project-based development in AI, machine learning, computer vision, Android, and web applications. It does not list professional employment, awards, or certifications.'
   };
   const demoAnswers = [
@@ -50,12 +50,16 @@
       reply: 'JS Feeds & Fodders Business Website is a live site for a veterinary-led livestock nutrition business based in Hasilpur. It presents silage, hay, wanda, and mineral products, farm consultancy, product inquiries, online ordering, cart and checkout, order tracking, and WhatsApp ordering. The business describes Pakistan-wide supply and UAE export availability. Live website: https://drabdulbasitjs.com/ Source code: https://github.com/asmahsp56/JS-Silage-and-Wanda-factory-hasilpur'
     },
     {
+      match: /resume analyzer|resume analyser/i,
+      reply: 'I could not find an AI Resume Analyzer in the current portfolio files, so I do not have verified project details to share. If this is one of Asma’s projects, its repository or accurate description can be added to the portfolio.'
+    },
+    {
       match: /project|portfolio|work|built|made/i,
       reply: portfolioContext.projects.join('\n\n')
     },
     {
       match: /research|interest|industrial|defect|vision/i,
-      reply: 'Asma’s stated research interests are Artificial Intelligence, Machine Learning, Computer Vision, Industrial Defect Detection, and Intelligent Systems.'
+      reply: portfolioContext.research
     },
     {
       match: /skill|technology|tech stack|tools|programming/i,
@@ -63,7 +67,7 @@
     },
     {
       match: /education|degree|graduate|university|study background/i,
-      reply: 'Asma is a Computer Science graduate. The portfolio does not currently list an institution or graduation year.'
+      reply: portfolioContext.education
     },
     {
       match: /experience|achievement|award|job|employment|certification/i,
