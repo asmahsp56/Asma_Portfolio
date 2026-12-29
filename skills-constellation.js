@@ -3,7 +3,7 @@ const categories = [
     id: 'programming',
     title: 'Programming',
     icon: 'fa-solid fa-code',
-    color: 0x00e5ff,
+    color: 0x64e6c2,
     description: 'Programming languages listed in Asma’s technical skill set.',
     technologies: [
       ['Python', 'fa-brands fa-python'],
@@ -21,7 +21,7 @@ const categories = [
     id: 'ai',
     title: 'Artificial Intelligence & Machine Learning',
     icon: 'fa-solid fa-brain',
-    color: 0xa855f7,
+    color: 0xa5f3dc,
     description: 'Core AI, machine-learning, and data-science methods listed in the portfolio.',
     technologies: [
       ['Artificial Intelligence', 'fa-solid fa-brain'],
@@ -41,7 +41,7 @@ const categories = [
     id: 'vision',
     title: 'Computer Vision',
     icon: 'fa-solid fa-eye',
-    color: 0xff2e93,
+    color: 0x64e6c2,
     description: 'Vision, detection, and text-extraction technologies represented in Asma’s projects.',
     technologies: [
       ['Computer Vision', 'fa-solid fa-eye'],
@@ -59,7 +59,7 @@ const categories = [
     id: 'applications',
     title: 'Web & Application Development',
     icon: 'fa-solid fa-cubes',
-    color: 0x8d7cff,
+    color: 0xa5f3dc,
     description: 'Web, mobile, enterprise, and XR technologies listed in the portfolio.',
     technologies: [
       ['HTML5', 'fa-brands fa-html5'],
@@ -86,7 +86,7 @@ const categories = [
     id: 'generative',
     title: 'Generative AI & NLP',
     icon: 'fa-solid fa-wand-magic-sparkles',
-    color: 0xd17cff,
+    color: 0x64e6c2,
     description: 'Generative models, language technologies, and retrieval concepts listed in the portfolio.',
     technologies: [
       ['Generative AI', 'fa-solid fa-wand-magic-sparkles'],
@@ -106,7 +106,7 @@ const categories = [
     id: 'tools',
     title: 'Databases & Development Tools',
     icon: 'fa-solid fa-database',
-    color: 0xff7cbd,
+    color: 0xa5f3dc,
     description: 'Database systems and development tools listed in Asma’s technical skill set.',
     technologies: [
       ['SQL', 'fa-solid fa-database'],
@@ -184,7 +184,7 @@ if (stage && canvas && nodeButtons.length === categories.length && panelTitle &&
 
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const compactLayout = window.matchMedia('(max-width: 760px)').matches;
-  if (!reducedMotion && !compactLayout) {
+  if (!reducedMotion) {
     import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js')
       .then((THREE) => {
         try {
@@ -194,27 +194,27 @@ if (stage && canvas && nodeButtons.length === categories.length && panelTitle &&
             antialias: false,
             powerPreference: 'low-power'
           });
-          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.2));
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, compactLayout ? 1 : 1.2));
           renderer.setClearColor(0x000000, 0);
 
           const scene = new THREE.Scene();
           const camera = new THREE.PerspectiveCamera(44, 1, 0.1, 60);
           const universe = new THREE.Group();
           scene.add(universe);
-          scene.add(new THREE.AmbientLight(0x8f8de4, 1.5));
+          scene.add(new THREE.AmbientLight(0x8ddfca, 1.5));
 
-          const violetLight = new THREE.PointLight(0xa855f7, 34, 11);
+          const violetLight = new THREE.PointLight(0x64e6c2, 34, 11);
           violetLight.position.set(-2.2, 2.8, 4);
           scene.add(violetLight);
-          const roseLight = new THREE.PointLight(0xff2e93, 40, 10);
+          const roseLight = new THREE.PointLight(0xa5f3dc, 40, 10);
           roseLight.position.set(3.2, -2.4, 1.4);
           scene.add(roseLight);
 
           const core = new THREE.Mesh(
             new THREE.SphereGeometry(0.78, 28, 20),
             new THREE.MeshStandardMaterial({
-              color: 0x17122b,
-              emissive: 0x351b64,
+              color: 0x142d35,
+              emissive: 0x1d6656,
               emissiveIntensity: 1.05,
               metalness: 0.58,
               roughness: 0.38
@@ -223,25 +223,26 @@ if (stage && canvas && nodeButtons.length === categories.length && panelTitle &&
           universe.add(core);
           const coreShell = new THREE.LineSegments(
             new THREE.WireframeGeometry(new THREE.SphereGeometry(0.9, 18, 12)),
-            new THREE.LineBasicMaterial({ color: 0xa855f7, transparent: true, opacity: 0.34 })
+            new THREE.LineBasicMaterial({ color: 0x64e6c2, transparent: true, opacity: 0.34 })
           );
           universe.add(coreShell);
 
           const coreOrbitA = new THREE.Mesh(
             new THREE.TorusGeometry(1.05, 0.008, 5, 96),
-            new THREE.MeshBasicMaterial({ color: 0xa855f7, transparent: true, opacity: 0.36 })
+            new THREE.MeshBasicMaterial({ color: 0x64e6c2, transparent: true, opacity: 0.36 })
           );
           coreOrbitA.rotation.set(1.05, 0.28, 0.2);
           universe.add(coreOrbitA);
           const coreOrbitB = new THREE.Mesh(
             new THREE.TorusGeometry(1.19, 0.005, 5, 96),
-            new THREE.MeshBasicMaterial({ color: 0xff2e93, transparent: true, opacity: 0.25 })
+            new THREE.MeshBasicMaterial({ color: 0xa5f3dc, transparent: true, opacity: 0.25 })
           );
           coreOrbitB.rotation.set(1.75, 0.65, 0.48);
           universe.add(coreOrbitB);
 
           const stars = [];
-          for (let index = 0; index < 110; index++) {
+          const starCount = compactLayout ? 56 : 110;
+          for (let index = 0; index < starCount; index++) {
             const angle = index * 2.399963;
             const radius = 3.15 + (index % 7) * 0.2;
             stars.push(
@@ -255,7 +256,7 @@ if (stage && canvas && nodeButtons.length === categories.length && panelTitle &&
           universe.add(new THREE.Points(
             starGeometry,
             new THREE.PointsMaterial({
-              color: 0xe7d8ff,
+              color: 0xf1f7f5,
               size: 0.018,
               transparent: true,
               opacity: 0.7,
@@ -316,7 +317,7 @@ if (stage && canvas && nodeButtons.length === categories.length && panelTitle &&
           const connections = new THREE.LineSegments(
             connectionGeometry,
             new THREE.LineBasicMaterial({
-              color: 0xb17aff,
+              color: 0x64e6c2,
               transparent: true,
               opacity: 0.42,
               blending: THREE.AdditiveBlending
@@ -407,21 +408,22 @@ if (stage && canvas && nodeButtons.length === categories.length && panelTitle &&
             frame = 0;
             if (!active) return;
             if (time - lastFrame >= 33) {
+              const delta = lastFrame ? Math.min((time - lastFrame) / 33, 2) : 1;
               lastFrame = time;
-              universe.rotation.x += (pointerY - universe.rotation.x) * 0.035;
-              universe.rotation.y += (pointerX - universe.rotation.y) * 0.035;
+              universe.rotation.x += (pointerY - universe.rotation.x) * 0.045 * delta;
+              universe.rotation.y += (pointerX + time * 0.00007 - universe.rotation.y) * 0.045 * delta;
               if (!stage.matches(':hover') && !stage.contains(document.activeElement)) {
-                orbit.rotation.z += 0.0007;
+                orbit.rotation.z += 0.0024 * delta;
               }
-              coreOrbitA.rotation.z -= 0.002;
-              coreOrbitB.rotation.y += 0.0016;
+              coreOrbitA.rotation.z -= 0.005 * delta;
+              coreOrbitB.rotation.y += 0.0038 * delta;
               universe.updateMatrixWorld(true);
               camera.updateMatrixWorld();
 
               const connectionAttribute = connectionGeometry.getAttribute('position');
               const pulseAttribute = pulseGeometry.getAttribute('position');
               nodeGroups.forEach((node, index) => {
-                node.rotation.y += 0.005 + index * 0.00035;
+                node.rotation.y += (0.008 + index * 0.0005) * delta;
                 const offset = index * 6;
                 connectionAttribute.array[offset] = center.x;
                 connectionAttribute.array[offset + 1] = center.y;
@@ -429,7 +431,7 @@ if (stage && canvas && nodeButtons.length === categories.length && panelTitle &&
                 connectionAttribute.array[offset + 3] = node.position.x;
                 connectionAttribute.array[offset + 4] = node.position.y;
                 connectionAttribute.array[offset + 5] = node.position.z;
-                const pulse = (time * 0.00018 + index / nodeGroups.length) % 1;
+                const pulse = (time * 0.00024 + index / nodeGroups.length) % 1;
                 pulseAttribute.array[index * 3] = node.position.x * pulse;
                 pulseAttribute.array[index * 3 + 1] = node.position.y * pulse;
                 pulseAttribute.array[index * 3 + 2] = node.position.z * pulse;
