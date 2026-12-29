@@ -3,7 +3,7 @@ const stage = canvas?.closest('.hero-visual');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const compactLayout = window.matchMedia('(max-width: 760px)').matches;
 
-if (canvas && stage && !reducedMotion && !compactLayout) {
+if (canvas && stage && !reducedMotion) {
   import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js').then((THREE) => {
   try {
     const renderer = new THREE.WebGLRenderer({
@@ -12,7 +12,7 @@ if (canvas && stage && !reducedMotion && !compactLayout) {
       antialias: false,
       powerPreference: 'low-power'
     });
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.35));
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, compactLayout ? 1 : 1.25));
     renderer.setClearColor(0x000000, 0);
 
     const scene = new THREE.Scene();
@@ -22,12 +22,12 @@ if (canvas && stage && !reducedMotion && !compactLayout) {
     scene.add(sphere);
 
     const planet = new THREE.Mesh(
-      new THREE.SphereGeometry(0.82, 36, 26),
+      new THREE.SphereGeometry(0.82, compactLayout ? 24 : 36, compactLayout ? 18 : 26),
       new THREE.MeshStandardMaterial({
-        color: 0x17122b,
+        color: 0x142d35,
         metalness: 0.62,
         roughness: 0.48,
-        emissive: 0x2d1652,
+        emissive: 0x1d6656,
         emissiveIntensity: 0.7
       })
     );
@@ -35,18 +35,18 @@ if (canvas && stage && !reducedMotion && !compactLayout) {
 
     const planetGrid = new THREE.LineSegments(
       new THREE.WireframeGeometry(new THREE.SphereGeometry(0.835, 20, 14)),
-      new THREE.LineBasicMaterial({ color: 0xa855f7, transparent: true, opacity: 0.24 })
+      new THREE.LineBasicMaterial({ color: 0x64e6c2, transparent: true, opacity: 0.24 })
     );
     sphere.add(planetGrid);
-    scene.add(new THREE.AmbientLight(0x9b8fc9, 1.15));
-    const roseLight = new THREE.PointLight(0xff2e93, 28, 8);
+    scene.add(new THREE.AmbientLight(0x8ddfca, 1.15));
+    const roseLight = new THREE.PointLight(0xa5f3dc, 28, 8);
     roseLight.position.set(-2.2, 1.8, 2.8);
     scene.add(roseLight);
-    const violetLight = new THREE.PointLight(0xa855f7, 32, 8);
+    const violetLight = new THREE.PointLight(0x64e6c2, 32, 8);
     violetLight.position.set(2.4, -1.6, -1.4);
     scene.add(violetLight);
 
-    const count = window.innerWidth < 900 ? 190 : 330;
+    const count = compactLayout ? 128 : window.innerWidth < 900 ? 190 : 330;
     const positions = [];
     const goldenAngle = Math.PI * (3 - Math.sqrt(5));
     for (let i = 0; i < count; i++) {
@@ -73,7 +73,7 @@ if (canvas && stage && !reducedMotion && !compactLayout) {
     const pointGeometry = new THREE.BufferGeometry();
     pointGeometry.setAttribute('position', new THREE.BufferAttribute(nodes, 3));
     const points = new THREE.Points(pointGeometry, new THREE.PointsMaterial({
-      color: 0xe3d1ff,
+      color: 0xf1f7f5,
       size: 0.032,
       transparent: true,
       opacity: 0.94,
@@ -82,8 +82,9 @@ if (canvas && stage && !reducedMotion && !compactLayout) {
     sphere.add(points);
 
     const satellites = [];
-    for (let i = 0; i < 92; i++) {
-      const vertical = 1 - 2 * (i / 91);
+    const satelliteCount = compactLayout ? 48 : 92;
+    for (let i = 0; i < satelliteCount; i++) {
+      const vertical = 1 - 2 * (i / (satelliteCount - 1));
       const ringRadius = Math.sqrt(1 - vertical * vertical);
       const angle = goldenAngle * i;
       const radius = 1.32 + ((i * 17) % 13) / 42;
@@ -101,7 +102,7 @@ if (canvas && stage && !reducedMotion && !compactLayout) {
     sphere.add(new THREE.Points(
       satelliteGeometry,
       new THREE.PointsMaterial({
-        color: 0xff74b0,
+        color: 0xa5f3dc,
         size: 0.018,
         transparent: true,
         opacity: 0.64,
@@ -112,7 +113,7 @@ if (canvas && stage && !reducedMotion && !compactLayout) {
     const linkGeometry = new THREE.BufferGeometry();
     linkGeometry.setAttribute('position', new THREE.Float32BufferAttribute(links, 3));
     const linkLines = new THREE.LineSegments(linkGeometry, new THREE.LineBasicMaterial({
-      color: 0xb17aff,
+      color: 0x64e6c2,
       transparent: true,
       opacity: 0.26,
       blending: THREE.AdditiveBlending
@@ -121,11 +122,11 @@ if (canvas && stage && !reducedMotion && !compactLayout) {
 
     const core = new THREE.Mesh(
       new THREE.SphereGeometry(0.52, 24, 18),
-      new THREE.MeshBasicMaterial({ color: 0xff2e93, transparent: true, opacity: 0.045 })
+      new THREE.MeshBasicMaterial({ color: 0xa5f3dc, transparent: true, opacity: 0.045 })
     );
     sphere.add(core);
     const orbitMaterial = new THREE.MeshBasicMaterial({
-      color: 0xa855f7,
+      color: 0x64e6c2,
       transparent: true,
       opacity: 0.2
     });
@@ -134,7 +135,7 @@ if (canvas && stage && !reducedMotion && !compactLayout) {
     sphere.add(orbitA);
     const orbitB = new THREE.Mesh(
       new THREE.TorusGeometry(1.48, 0.002, 5, 120),
-      new THREE.MeshBasicMaterial({ color: 0xff2e93, transparent: true, opacity: 0.16 })
+      new THREE.MeshBasicMaterial({ color: 0xa5f3dc, transparent: true, opacity: 0.16 })
     );
     orbitB.rotation.set(1.78, 0.45, 0.58);
     sphere.add(orbitB);
@@ -177,11 +178,16 @@ if (canvas && stage && !reducedMotion && !compactLayout) {
       frame = 0;
       if (!inView) return;
       if (time - lastFrame > 30) {
+        const delta = lastFrame ? Math.min((time - lastFrame) / 33, 2) : 1;
         lastFrame = time;
-        sphere.rotation.y += 0.0022;
-        sphere.rotation.x += (pointerY * 0.13 - sphere.rotation.x) * 0.035;
-        camera.position.x += (pointerX * 0.68 - camera.position.x) * 0.035;
-        camera.position.y += (-pointerY * 0.48 - camera.position.y) * 0.035;
+        sphere.rotation.y += 0.006 * delta;
+        sphere.rotation.z += 0.0008 * delta;
+        orbitA.rotation.z += 0.0012 * delta;
+        orbitB.rotation.y -= 0.001 * delta;
+        core.scale.setScalar(1 + Math.sin(time * 0.0016) * 0.025);
+        sphere.rotation.x += (pointerY * 0.16 - sphere.rotation.x) * 0.045 * delta;
+        camera.position.x += (pointerX * 0.82 - camera.position.x) * 0.045 * delta;
+        camera.position.y += (-pointerY * 0.62 - camera.position.y) * 0.045 * delta;
         camera.lookAt(0, 0, 0);
         renderer.render(scene, camera);
       }
