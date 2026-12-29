@@ -615,39 +615,6 @@
     indicator.style.width = `${progress}%`;
   }
 
-  function setupTheme() {
-    const allowed = ['dark', 'light'];
-    let theme = 'dark';
-    try {
-      const stored = window.localStorage.getItem('thinking-machine-theme');
-      if (allowed.includes(stored)) theme = stored;
-    } catch (error) {
-      console.warn('Journal theme preference could not be read; using the dark theme.', error);
-    }
-    document.body.dataset.theme = theme;
-    const button = document.querySelector('[data-theme-toggle]');
-    const label = document.querySelector('[data-theme-label]');
-    if (!button) return;
-
-    function updateButton() {
-      const next = document.body.dataset.theme === 'dark' ? 'light' : 'dark';
-      button.setAttribute('aria-pressed', String(document.body.dataset.theme === 'light'));
-      button.setAttribute('aria-label', `Switch to ${next} mode`);
-      if (label) label.textContent = `${next[0].toUpperCase()}${next.slice(1)} mode`;
-    }
-    updateButton();
-    button.addEventListener('click', () => {
-      const nextTheme = document.body.dataset.theme === 'dark' ? 'light' : 'dark';
-      document.body.dataset.theme = nextTheme;
-      try {
-        window.localStorage.setItem('thinking-machine-theme', nextTheme);
-      } catch (error) {
-        console.warn('Journal theme preference could not be saved.', error);
-      }
-      updateButton();
-    });
-  }
-
   async function loadMarkdown(entry) {
     const response = await fetch(entry.content);
     if (!response.ok) throw new Error(`Could not load ${entry.content}: HTTP ${response.status}`);
@@ -674,7 +641,6 @@
   }
 
   async function initialize() {
-    setupTheme();
     window.addEventListener('scroll', updateReadingProgress, { passive: true });
     window.addEventListener('resize', updateReadingProgress, { passive: true });
 
