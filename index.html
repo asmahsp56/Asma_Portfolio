@@ -2,10 +2,16 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Asma Ahmad | AI/ML Portfolio</title>
+    <title>Asma Ahmad — AI, Machine Learning &amp; Computer Vision</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <meta name="description" content="Asma Ahmad - AI/ML Engineer, Android Developer, and Full Stack Web Developer building intelligent real-world systems.">
+    <meta name="description" content="Asma Ahmad is a computer science graduate exploring artificial intelligence, machine learning, computer vision, and intelligent systems through practical software projects.">
+    <meta name="theme-color" content="#06060f">
+    <link rel="canonical" href="https://asmahsp56.github.io/Asma_Portfolio/">
+    <meta property="og:title" content="Asma Ahmad — AI, Machine Learning &amp; Computer Vision">
+    <meta property="og:description" content="Research-minded AI and computer vision developer building intelligent systems for real-world use.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://asmahsp56.github.io/Asma_Portfolio/">
+    <meta property="og:image" content="https://asmahsp56.github.io/Asma_Portfolio/images/asma.jpg">
 
     <!-- Google Font -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -15,48 +21,53 @@
 
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="portfolio-home">
 
 <canvas id="techCanvas"></canvas>
+
+<a class="skip-link" href="#main-content">Skip to content</a>
 
 <div class="floating-social">
   <div class="social-line"></div>
   <a href="mailto:asmahsp56@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
-  <a href="https://www.linkedin.com/in/asma-ahmad-cs" target="_blank" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-  <a href="https://github.com/asmahsp56" target="_blank" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
-  <a href="https://wa.me/923202630070" target="_blank" title="WhatsApp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <a href="https://www.linkedin.com/in/asma-ahmad-cs" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+  <a href="https://github.com/asmahsp56" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+  <a href="https://wa.me/923202630070" target="_blank" rel="noopener noreferrer" title="WhatsApp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 </div>
 
 <a href="#" id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
 
 
 <!-- NAVBAR -->
-<nav class="navbar">
-    <div class="logo">Asma Ahmad</div>
+<nav class="navbar" aria-label="Main navigation">
+    <a class="logo" href="#top" aria-label="Asma Ahmad, back to top">Asma Ahmad<span class="logo-mark"> / AI</span></a>
     <ul>
+        <li><a href="#top">Home</a></li>
         <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#journal">Journal</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
     </ul>
 </nav>
 
 <!-- HERO SECTION -->
-<header class="hero">
+<header class="hero" id="top">
     <div class="hero-content">
-        <div class="profile-wrap">
-            <img src="images/asma.jpg" alt="Asma Ahmad" class="profile-photo">
-        </div>
         <div class="hero-text">
-            <span class="eyebrow">Hello, I'm</span>
-            <h1>Asma Ahmad</h1>
-            <div class="role-typer" id="roleTyper"></div>
-            <p>
-Computer Science graduate passionate about Artificial Intelligence, Machine Learning, and Full Stack Development. I build AI-powered web applications, intelligent mobile systems, and practical software solutions using modern technologies and pretrained language models.
-</p>
+            <div class="hero-intro">
+                <img src="images/asma.jpg" alt="Portrait of Asma Ahmad" class="profile-photo">
+                <span class="eyebrow">Independent mind · Intelligent systems</span>
+            </div>
+            <h1>Building intelligence<br><span>for the real world.</span></h1>
+            <div class="hero-role"><span class="role-label">FOCUS</span><div class="role-typer" id="roleTyper" aria-label="AI Engineer"></div></div>
+            <p class="hero-lede">I’m Asma Ahmad, a computer science graduate working at the intersection of AI, machine learning, and computer vision. I turn research-minded curiosity into practical tools—from assistive mobile vision to language-powered learning.</p>
             <div class="hero-buttons">
-                <a href="#projects" class="btn primary">View My Work</a>
-                <a href="Asma_Ahmad_Resume.pdf" target="_blank" class="btn secondary">Download Resume</a>
+                <a href="#projects" class="btn primary">Explore selected work <span aria-hidden="true">↗</span></a>
+                <a href="Asma_Ahmad_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">View résumé <span aria-hidden="true">↗</span></a>
             </div>
             <div class="tech-badges">
                 <span><i class="fa-brands fa-python"></i> Python</span>
@@ -67,116 +78,230 @@ Computer Science graduate passionate about Artificial Intelligence, Machine Lear
                 <span><i class="fa-solid fa-diagram-project"></i> Scikit-learn</span>
             </div>
         </div>
+        <div class="hero-visual" aria-label="Interactive three-dimensional neural network visualization">
+            <div class="visual-orbit orbit-one"></div>
+            <div class="visual-orbit orbit-two"></div>
+            <div class="visual-crosshair crosshair-one"></div>
+            <div class="visual-crosshair crosshair-two"></div>
+            <span class="universe-tag tag-ai" aria-hidden="true">AI</span>
+            <span class="universe-tag tag-ml" aria-hidden="true">ML</span>
+            <span class="universe-tag tag-cv" aria-hidden="true">CV</span>
+            <canvas id="neuralSphere" aria-hidden="true"></canvas>
+            <div class="visual-caption"><span class="live-dot"></span> A NETWORK IN MOTION</div>
+            <span class="visual-coordinate">AI · CV · SYSTEMS</span>
+        </div>
     </div>
+    <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
 </header>
 
+<main id="main-content">
 <!-- ABOUT SECTION -->
-<section class="section about" id="about">
-    <span class="eyebrow">Get to know me</span>
-    <h2>About Me</h2>
-    <p>
-        I am a Computer Science graduate with a strong interest in Artificial Intelligence,
-        Machine Learning, and Web Development. I have hands-on experience in building
-        intelligent systems, Android applications, and full-stack web applications.
-        I specialize in deploying real-time computer vision models such as YOLOv8,
-        converting them into TensorFlow Lite for mobile deployment, and integrating
-        RESTful APIs with database systems.
-        <br><br>
-        I enjoy solving real-world problems using technology and continuously
-        improving my technical expertise.
-    </p>
+<section class="section about identity-section" id="about" aria-labelledby="about-title">
+    <header class="identity-heading">
+        <div>
+            <span class="eyebrow">01 — The person behind the models</span>
+            <h2 id="about-title">BEHIND THE<br><span>INTELLIGENCE</span></h2>
+        </div>
+        <p class="identity-deck">
+            I’m Asma, a Computer Science graduate drawn to Artificial Intelligence,
+            Machine Learning, and Computer Vision — especially where perception can
+            become useful in the world beyond a screen.
+        </p>
+    </header>
+
+    <div class="identity-composition">
+        <div class="identity-universe" role="group" aria-labelledby="identity-visual-label">
+            <span class="identity-visual-label" id="identity-visual-label">NEURAL IDENTITY / 01</span>
+            <svg class="identity-network" viewBox="0 0 600 520" aria-hidden="true">
+                <path class="identity-connection" d="M300 260 300 68M300 260 506 190M300 260 300 455M300 260 94 190"></path>
+                <path class="identity-connection identity-connection-secondary" d="M300 68 506 190M506 190 300 455M300 455 94 190M94 190 300 68"></path>
+                <circle class="identity-particle" cx="300" cy="68" r="3"></circle>
+                <circle class="identity-particle identity-particle-two" cx="506" cy="190" r="2.5"></circle>
+                <circle class="identity-particle identity-particle-three" cx="300" cy="455" r="3"></circle>
+                <circle class="identity-particle identity-particle-four" cx="94" cy="190" r="2.5"></circle>
+                <circle class="identity-particle identity-particle-five" cx="414" cy="153" r="2"></circle>
+                <circle class="identity-particle identity-particle-six" cx="188" cy="350" r="2"></circle>
+            </svg>
+            <div class="identity-orbit identity-orbit-one" aria-hidden="true"></div>
+            <div class="identity-orbit identity-orbit-two" aria-hidden="true"></div>
+            <div class="identity-core" aria-hidden="true">
+                <span>ASMA AHMAD</span>
+                <strong>COMPUTER<br>SCIENCE</strong>
+                <small>CURIOUS BY DESIGN</small>
+            </div>
+
+            <button class="identity-node identity-node-ai is-active" type="button"
+                    data-identity-focus data-insight-title="Learning toward useful intelligence"
+                    data-insight-text="I’m interested in Artificial Intelligence and Machine Learning as foundations for practical intelligent systems."
+                    data-insight-href="#research" data-insight-link="Explore research interests"
+                    aria-controls="identity-insight" aria-pressed="true">
+                <span class="identity-node-symbol"><i class="fa-solid fa-brain" aria-hidden="true"></i></span>
+                <span>AI &amp; MACHINE LEARNING</span>
+            </button>
+            <button class="identity-node identity-node-vision" type="button"
+                    data-identity-focus data-insight-title="Perception in the real world"
+                    data-insight-text="My collaborative Final Year Project was a Smart Navigation Android application combining GPS guidance with YOLO-based object detection."
+                    data-insight-href="smart_navigation.html" data-insight-link="View Smart Navigation project"
+                    aria-controls="identity-insight" aria-pressed="false">
+                <span class="identity-node-symbol"><i class="fa-solid fa-eye" aria-hidden="true"></i></span>
+                <span>COMPUTER VISION</span>
+            </button>
+            <button class="identity-node identity-node-industry" type="button"
+                    data-identity-focus data-insight-title="Smaller, sharper vision"
+                    data-insight-text="I’m exploring industrial defect detection and lightweight computer-vision systems."
+                    data-insight-href="#research" data-insight-link="Explore research interests"
+                    aria-controls="identity-insight" aria-pressed="false">
+                <span class="identity-node-symbol"><i class="fa-solid fa-microchip" aria-hidden="true"></i></span>
+                <span>INDUSTRIAL VISION</span>
+            </button>
+            <button class="identity-node identity-node-systems" type="button"
+                    data-identity-focus data-insight-title="Systems that interpret"
+                    data-insight-text="My curiosity extends to intelligent perception and emerging AI technologies."
+                    data-insight-href="#projects" data-insight-link="Explore project work"
+                    aria-controls="identity-insight" aria-pressed="false">
+                <span class="identity-node-symbol"><i class="fa-solid fa-network-wired" aria-hidden="true"></i></span>
+                <span>INTELLIGENT SYSTEMS</span>
+            </button>
+            <span class="identity-map-caption">CURIOSITY → PERCEPTION → PRACTICAL SYSTEMS</span>
+        </div>
+
+        <div class="identity-story">
+            <span class="identity-story-index">A PROFILE IN PROGRESS / 01</span>
+            <h3>From computer science<br>to machine perception.</h3>
+            <p class="identity-story-copy">
+                I’m motivated by intelligent systems that can do more than work in a demo:
+                I want to understand how AI and vision can be made practical, lightweight,
+                and useful in real environments.
+            </p>
+            <div class="identity-academic">
+                <span class="identity-academic-mark" aria-hidden="true">BS</span>
+                <div>
+                    <span class="identity-academic-label">ACADEMIC FOUNDATION</span>
+                    <strong>BS Computer Science</strong>
+                    <span>University of the Punjab · Lahore</span>
+                </div>
+            </div>
+            <div class="identity-insight" id="identity-insight" aria-live="polite">
+                <span class="identity-insight-label">CURRENT SIGNAL / SELECT A DISCIPLINE</span>
+                <h4 id="identity-insight-title">Learning toward useful intelligence</h4>
+                <p id="identity-insight-text">I’m interested in Artificial Intelligence and Machine Learning as foundations for practical intelligent systems.</p>
+                <a class="identity-insight-link" id="identity-insight-link" href="#research">Explore research interests</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="identity-journey" aria-labelledby="identity-journey-title">
+        <div class="identity-journey-heading">
+            <span class="identity-story-index">A FEW CONNECTED MILESTONES</span>
+            <h3 id="identity-journey-title">A journey in systems &amp; perception</h3>
+        </div>
+        <ol class="identity-timeline">
+            <li>
+                <span class="identity-step-index">01</span>
+                <span class="identity-step-label">ACADEMIC FOUNDATION</span>
+                <h4>BS Computer Science</h4>
+                <p>University of the Punjab, Lahore — a foundation for exploring computing and intelligent systems.</p>
+            </li>
+            <li>
+                <span class="identity-step-index">02</span>
+                <span class="identity-step-label">COLLABORATIVE FINAL YEAR PROJECT</span>
+                <h4>Smart Navigation</h4>
+                <p>An Android application bringing together GPS guidance and YOLO-based object detection.</p>
+            </li>
+            <li>
+                <span class="identity-step-index">03</span>
+                <span class="identity-step-label">ONGOING EXPLORATION</span>
+                <h4>Lightweight computer vision</h4>
+                <p>Exploring industrial defect detection, intelligent perception, and emerging AI technologies.</p>
+            </li>
+        </ol>
+    </div>
+
+    <aside class="identity-motivation">
+        <span class="identity-motivation-label">RESEARCH MOTIVE</span>
+        <p>Build intelligent perception that can move beyond a dataset and meet the complexity of the real world.</p>
+        <span class="identity-motivation-mark" aria-hidden="true">↗</span>
+    </aside>
+</section>
+
+<section class="section research" id="research">
+    <span class="eyebrow">02 — Questions worth exploring</span>
+    <h2>Research interests</h2>
+    <p class="section-intro">Areas I’m drawn to as I keep learning, building, and looking for more thoughtful applications of intelligent technology.</p>
+    <div class="research-grid">
+        <article class="research-item"><span class="research-number">01</span><div><h3>Artificial intelligence</h3><p>Designing practical systems that bring useful intelligence into everyday workflows.</p></div><span class="research-arrow" aria-hidden="true">↗</span></article>
+        <article class="research-item"><span class="research-number">02</span><div><h3>Machine learning</h3><p>Learning from data to make software more adaptive, informed, and capable.</p></div><span class="research-arrow" aria-hidden="true">↗</span></article>
+        <article class="research-item"><span class="research-number">03</span><div><h3>Computer vision</h3><p>Helping machines interpret visual information in useful real-world contexts.</p></div><span class="research-arrow" aria-hidden="true">↗</span></article>
+        <article class="research-item"><span class="research-number">04</span><div><h3>Industrial defect detection</h3><p>Exploring visual inspection approaches that can support quality and consistency.</p></div><span class="research-arrow" aria-hidden="true">↗</span></article>
+        <article class="research-item"><span class="research-number">05</span><div><h3>Intelligent systems</h3><p>Connecting models, interfaces, and devices into accessible end-to-end experiences.</p></div><span class="research-arrow" aria-hidden="true">↗</span></article>
+    </div>
 </section>
 
 <section class="section skills" id="skills">
 
-<span class="eyebrow">What I work with</span>
-<h2>Technical Skills</h2>
-
-<div class="skills-container">
-
-<div class="skill-box">
-<h3>Programming</h3>
-<div class="skill-pills">
-<span class="skill-pill"><i class="fa-brands fa-python"></i>Python</span>
-<span class="skill-pill"><i class="fa-solid fa-code"></i>C</span>
-<span class="skill-pill"><i class="fa-solid fa-code"></i>C++</span>
-<span class="skill-pill"><i class="fa-solid fa-code"></i>C#</span>
-<span class="skill-pill"><i class="fa-brands fa-android"></i>Kotlin</span>
-<span class="skill-pill"><i class="fa-solid fa-database"></i>SQL</span>
-</div>
+<div class="ecosystem-heading">
+    <span class="eyebrow">03 — Connected disciplines</span>
+    <h2>THE INTELLIGENCE ECOSYSTEM</h2>
+    <p class="section-intro">Explore the languages, models, vision systems, and tools that connect Asma’s technical work.</p>
 </div>
 
-<div class="skill-box">
-<h3>Web & Application Development</h3>
-<div class="skill-pills">
-<span class="skill-pill"><i class="fa-brands fa-html5"></i>HTML5</span>
-<span class="skill-pill"><i class="fa-brands fa-css3-alt"></i>CSS3</span>
-<span class="skill-pill"><i class="fa-brands fa-js"></i>JavaScript</span>
-<span class="skill-pill"><i class="fa-solid fa-flask"></i>Flask</span>
-<span class="skill-pill"><i class="fa-solid fa-plug"></i>APIs</span>
-<span class="skill-pill"><i class="fa-solid fa-plug"></i>REST APIs</span>
-<span class="skill-pill"><i class="fa-solid fa-globe"></i>Web Applications</span>
-<span class="skill-pill"><i class="fa-solid fa-mobile-screen"></i>Mobile Applications</span>
-<span class="skill-pill"><i class="fa-solid fa-building"></i>Enterprise Application Development</span>
-<span class="skill-pill"><i class="fa-brands fa-android"></i>Android Studio</span>
-</div>
-</div>
+<div class="ecosystem-layout">
+    <div class="ecosystem-stage" id="ecosystem-stage" aria-label="Interactive technical skill constellation">
+        <canvas class="ecosystem-canvas" id="ecosystem-canvas" aria-hidden="true"></canvas>
+        <svg class="ecosystem-fallback-lines" viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="34"></circle>
+            <path d="M50 50 50 16M50 50 79 33M50 50 79 67M50 50 50 84M50 50 21 67M50 50 21 33"></path>
+        </svg>
+        <div class="ecosystem-core" aria-hidden="true">
+            <span>ASMA / SYSTEM MAP</span>
+            <strong>TECHNICAL<br>ECOSYSTEM</strong>
+        </div>
 
-<div class="skill-box">
-<h3>Artificial Intelligence & Machine Learning</h3>
-<div class="skill-pills">
-<span class="skill-pill"><i class="fa-solid fa-brain"></i>Artificial Intelligence</span>
-<span class="skill-pill"><i class="fa-solid fa-chart-line"></i>Machine Learning</span>
-<span class="skill-pill"><i class="fa-solid fa-eye"></i>Computer Vision</span>
-<span class="skill-pill"><i class="fa-solid fa-network-wired"></i>Deep Learning</span>
-<span class="skill-pill"><i class="fa-solid fa-diagram-project"></i>TensorFlow</span>
-<span class="skill-pill"><i class="fa-solid fa-fire"></i>PyTorch</span>
-<span class="skill-pill"><i class="fa-solid fa-chart-line"></i>Scikit-learn</span>
-<span class="skill-pill"><i class="fa-solid fa-table"></i>Pandas</span>
-<span class="skill-pill"><i class="fa-solid fa-image"></i>OpenCV</span>
-<span class="skill-pill"><i class="fa-solid fa-eye"></i>YOLOv8</span>
-<span class="skill-pill"><i class="fa-solid fa-file-lines"></i>OCR</span>
-<span class="skill-pill"><i class="fa-solid fa-gears"></i>Image Processing</span>
-</div>
-</div>
+        <button class="ecosystem-node is-selected" type="button" data-category="programming" aria-label="Explore Programming" aria-controls="ecosystem-panel" aria-pressed="true">
+            <span class="ecosystem-node-orb"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+            <span class="ecosystem-node-label">Programming</span>
+        </button>
+        <button class="ecosystem-node" type="button" data-category="ai" aria-label="Explore Artificial Intelligence and Machine Learning" aria-controls="ecosystem-panel" aria-pressed="false">
+            <span class="ecosystem-node-orb"><i class="fa-solid fa-brain" aria-hidden="true"></i></span>
+            <span class="ecosystem-node-label"><span class="ecosystem-node-label-wide">Artificial Intelligence &amp; Machine Learning</span><span class="ecosystem-node-label-compact">AI &amp; Machine Learning</span></span>
+        </button>
+        <button class="ecosystem-node" type="button" data-category="vision" aria-label="Explore Computer Vision" aria-controls="ecosystem-panel" aria-pressed="false">
+            <span class="ecosystem-node-orb"><i class="fa-solid fa-eye" aria-hidden="true"></i></span>
+            <span class="ecosystem-node-label">Computer Vision</span>
+        </button>
+        <button class="ecosystem-node" type="button" data-category="applications" aria-label="Explore Web and Application Development" aria-controls="ecosystem-panel" aria-pressed="false">
+            <span class="ecosystem-node-orb"><i class="fa-solid fa-cube" aria-hidden="true"></i></span>
+            <span class="ecosystem-node-label"><span class="ecosystem-node-label-wide">Web &amp; Application Development</span><span class="ecosystem-node-label-compact">Web &amp; Apps</span></span>
+        </button>
+        <button class="ecosystem-node" type="button" data-category="generative" aria-label="Explore Generative AI and Natural Language Processing" aria-controls="ecosystem-panel" aria-pressed="false">
+            <span class="ecosystem-node-orb"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
+            <span class="ecosystem-node-label"><span class="ecosystem-node-label-wide">Generative AI &amp; NLP</span><span class="ecosystem-node-label-compact">GenAI &amp; NLP</span></span>
+        </button>
+        <button class="ecosystem-node" type="button" data-category="tools" aria-label="Explore Databases and Development Tools" aria-controls="ecosystem-panel" aria-pressed="false">
+            <span class="ecosystem-node-orb"><i class="fa-solid fa-database" aria-hidden="true"></i></span>
+            <span class="ecosystem-node-label"><span class="ecosystem-node-label-wide">Databases &amp; Development Tools</span><span class="ecosystem-node-label-compact">Databases &amp; Tools</span></span>
+        </button>
 
-<div class="skill-box">
-<h3>Generative AI & NLP</h3>
-<div class="skill-pills">
-<span class="skill-pill"><i class="fa-solid fa-wand-magic-sparkles"></i>Generative AI</span>
-<span class="skill-pill"><i class="fa-solid fa-language"></i>Natural Language Processing</span>
-<span class="skill-pill"><i class="fa-solid fa-brain"></i>Large Language Models</span>
-<span class="skill-pill"><i class="fa-solid fa-diagram-project"></i>Transformers</span>
-<span class="skill-pill"><i class="fa-solid fa-robot"></i>Hugging Face</span>
-<span class="skill-pill"><i class="fa-solid fa-robot"></i>Hugging Face Transformers</span>
-<span class="skill-pill"><i class="fa-solid fa-database"></i>RAG</span>
-<span class="skill-pill"><i class="fa-solid fa-robot"></i>AI Agents</span>
-<span class="skill-pill"><i class="fa-solid fa-brain"></i>Google FLAN-T5</span>
-</div>
-</div>
+        <span class="ecosystem-stage-caption">NEURAL MAP / SELECT A PLANET TO EXPLORE</span>
+    </div>
 
-<div class="skill-box">
-<h3>Databases, Development & Tools</h3>
-<div class="skill-pills">
-<span class="skill-pill"><i class="fa-solid fa-database"></i>MySQL</span>
-<span class="skill-pill"><i class="fa-solid fa-leaf"></i>MongoDB</span>
-<span class="skill-pill"><i class="fa-brands fa-git-alt"></i>Git</span>
-<span class="skill-pill"><i class="fa-brands fa-github"></i>GitHub</span>
-<span class="skill-pill"><i class="fa-solid fa-paper-plane"></i>Postman</span>
-<span class="skill-pill"><i class="fa-solid fa-code"></i>VS Code</span>
-<span class="skill-pill"><i class="fa-solid fa-code"></i>PyCharm</span>
-</div>
-</div>
-
-<div class="skill-box">
-<h3>XR & Emerging Technologies</h3>
-<div class="skill-pills">
-<span class="skill-pill"><i class="fa-solid fa-cube"></i>Unity</span>
-<span class="skill-pill"><i class="fa-solid fa-vr-cardboard"></i>XR Interaction Development</span>
-<span class="skill-pill"><i class="fa-solid fa-vr-cardboard"></i>AR/VR Development</span>
-</div>
-</div>
-
+    <aside class="ecosystem-panel" id="ecosystem-panel" role="region" aria-live="polite" aria-labelledby="ecosystem-panel-title">
+        <div class="ecosystem-panel-heading">
+            <span class="ecosystem-panel-icon" id="ecosystem-panel-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+            <div>
+                <span class="ecosystem-panel-kicker">ECOSYSTEM / DOMAIN 01</span>
+                <h3 id="ecosystem-panel-title">Programming</h3>
+            </div>
+        </div>
+        <p class="ecosystem-panel-description" id="ecosystem-panel-description">Programming languages listed in Asma’s technical skill set.</p>
+        <div class="ecosystem-panel-divider"></div>
+        <h4>TECHNOLOGIES</h4>
+        <ul class="ecosystem-technology-list" id="ecosystem-technologies"></ul>
+        <div class="ecosystem-projects">
+            <h4>CONNECTED WORK</h4>
+            <div class="ecosystem-project-links" id="ecosystem-projects"></div>
+        </div>
+    </aside>
 </div>
 
 </section>
@@ -184,14 +309,48 @@ Computer Science graduate passionate about Artificial Intelligence, Machine Lear
 <!-- PROJECTS SECTION -->
 <section class="section projects" id="projects">
 
-<span class="eyebrow">Selected work</span>
+<span class="eyebrow">04 — From idea to application</span>
 <h2>Main Projects</h2>
+<p class="section-intro">Selected work spanning applied AI, assistive technology, and real-world digital experiences.</p>
+
+<!-- ================= JS Feeds & Fodders Business Website ================= -->
+
+<div class="project-card">
+
+<h3>🌾 JS Feeds &amp; Fodders — Business Website</h3>
+<img src="images/js_feeds_fodders_website.png" alt="Homepage of the JS Feeds & Fodders business website" loading="lazy">
+
+<p>
+Built a live website for JS Feeds &amp; Fodders / JS Silage Wanda Factory, a veterinary-led
+livestock nutrition business based in Hasilpur. The site presents its silage, hay, wanda,
+and mineral products, farm consultancy, product inquiries, online ordering, cart and checkout,
+order tracking, and WhatsApp ordering. The business describes Pakistan-wide supply and UAE
+export availability.
+</p>
+<div class="tag-list">
+<span>Live Business Website</span>
+<span>E-commerce</span>
+<span>Product Catalog</span>
+<span>Online Ordering</span>
+</div>
+
+<div class="project-buttons">
+<a href="https://drabdulbasitjs.com/" target="_blank" rel="noopener noreferrer" class="btn primary">
+<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Website
+</a>
+<a href="https://github.com/asmahsp56/JS-Silage-and-Wanda-factory-hasilpur" target="_blank" rel="noopener noreferrer" class="btn secondary">
+<i class="fab fa-github" aria-hidden="true"></i> View Source Code
+</a>
+</div>
+
+</div>
 
 <!-- ================= Smart Study Assistant ================= -->
 
 <div class="project-card">
 
 <h3>🧠 Smart Study Assistant (AI Powered)</h3>
+<img src="images/smart.png" alt="Smart Study Assistant project interface" loading="lazy">
 
 <p>
 An AI-powered educational web application that automatically summarizes study material,
@@ -213,6 +372,7 @@ Google's FLAN-T5 pretrained language model.
 
 <a href="https://github.com/asmahsp56/smart_study_assistant"
 target="_blank"
+rel="noopener noreferrer"
 class="btn secondary">
 <i class="fab fa-github"></i> View Code
 </a>
@@ -227,6 +387,7 @@ class="btn secondary">
 <div class="project-card">
 
 <h3>🚶 Smart Navigation System for Visually Impaired</h3>
+<img src="images/smart_navigation.jpg" alt="Smart Navigation System for Visually Impaired project" loading="lazy">
 
 <p>
 AI-powered Android application that assists visually impaired users through
@@ -248,6 +409,7 @@ real-time obstacle detection and voice guidance using YOLOv8 and TensorFlow Lite
 
 <a href="https://github.com/asmahsp56/smart-navigation-for-visually-impaired"
 target="_blank"
+rel="noopener noreferrer"
 class="btn secondary">
 <i class="fab fa-github"></i> View Code
 </a>
@@ -262,6 +424,7 @@ class="btn secondary">
 <div class="project-card">
 
 <h3>📝 Handwritten Text Detection</h3>
+<img src="images/text_detection.jpg" alt="Handwritten Text Detection project" loading="lazy">
 
 <p>
 OCR-based intelligent application that extracts handwritten text from images
@@ -281,8 +444,9 @@ using computer vision and AI-based text recognition techniques.
 <i class="fas fa-eye"></i> View Project
 </a>
 
-<a href="hhttps://github.com/asmahsp56/Handwritten-Text-Detection-from-Images"
+<a href="https://github.com/asmahsp56/Handwritten-Text-Detection-from-Images"
 target="_blank"
+rel="noopener noreferrer"
 class="btn secondary">
 <i class="fab fa-github"></i> View Code
 </a>
@@ -297,6 +461,7 @@ class="btn secondary">
 <div class="project-card">
 
 <h3>🌤 Weather Forecast Application</h3>
+<img src="images/weather_App.jpg" alt="Weather Forecast Application project" loading="lazy">
 
 <p>
 Flask web application that provides real-time weather information including
@@ -317,6 +482,7 @@ temperature, humidity, wind speed, and weather conditions using Weather APIs.
 
 <a href="https://github.com/asmahsp56/Weather_Application"
 target="_blank"
+rel="noopener noreferrer"
 class="btn secondary">
 <i class="fab fa-github"></i> View Code
 </a>
@@ -331,6 +497,7 @@ class="btn secondary">
 <div class="project-card">
 
 <h3>💰 Expense Tracker Mobile App</h3>
+<img src="images/expense_tracker.jpg" alt="Expense Tracker mobile application" loading="lazy">
 
 <p>
 Android application developed to manage daily expenses, monitor spending habits,
@@ -351,6 +518,7 @@ and generate reports for better personal financial management.
 
 <a href="https://github.com/asmahsp56/Expense_Tracker-Mobile-App"
 target="_blank"
+rel="noopener noreferrer"
 class="btn secondary">
 <i class="fab fa-github"></i> View Code
 </a>
@@ -365,6 +533,7 @@ class="btn secondary">
 <div class="project-card">
 
 <h3>🌸 Iris Flower Classification</h3>
+<img src="images/iris_flower.jpg" alt="Iris Flower Classification project" loading="lazy">
 
 <p>
 Machine Learning classification model built with Scikit-learn to predict Iris flower
@@ -385,6 +554,7 @@ species with high accuracy using supervised learning techniques.
 
 <a href="https://github.com/asmahsp56/Iris_flower_classification"
 target="_blank"
+rel="noopener noreferrer"
 class="btn secondary">
 <i class="fab fa-github"></i> View Code
 </a>
@@ -395,7 +565,7 @@ class="btn secondary">
 
 
 
-<h2 style="margin-top:70px;">Other Projects</h2>
+<h2 class="other-projects-heading">Other Projects</h2>
 
 <div class="project-card">
 
@@ -409,6 +579,7 @@ and several UI/UX practice projects.
 
 <a href="https://github.com/asmahsp56"
 target="_blank"
+rel="noopener noreferrer"
 class="btn secondary">
 
 <i class="fab fa-github"></i>
@@ -420,28 +591,95 @@ View Code
 
 </section>
 
+<section class="section journal-preview" id="journal" aria-labelledby="journal-preview-title">
+    <div class="journal-preview-topline">
+        <span class="eyebrow">Research notebook / 01</span>
+        <span class="journal-preview-index">THE THINKING MACHINE · FIELD NOTES</span>
+    </div>
+    <div class="journal-preview-layout">
+        <div class="journal-preview-copy">
+            <h2 id="journal-preview-title">THE THINKING<br><span>MACHINE</span></h2>
+            <p class="journal-preview-subtitle">Research, Experiments, Discoveries &amp; Ideas.</p>
+            <p class="journal-preview-description">A workbench for documenting learning, technical experiments, research reflections, and questions in AI and Computer Vision.</p>
+            <a class="journal-preview-link" href="research-journal.html">Explore the research journal <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="journal-preview-signal" aria-label="The journal currently contains five unpublished drafts and no published articles">
+            <span class="journal-signal-kicker">NOTEBOOK STATUS</span>
+            <strong>05</strong>
+            <span>UNPUBLISHED DRAFTS</span>
+            <i aria-hidden="true"></i>
+            <small>No published entries yet</small>
+        </div>
+    </div>
+</section>
+
+<section class="section education" id="education">
+    <span class="eyebrow">05 — Foundations</span>
+    <h2>Curiosity, shaped by computer science.</h2>
+    <p class="section-intro">The academic background shared in my portfolio, with no dates or institutions added where they haven’t been provided.</p>
+    <div class="education-timeline">
+        <span class="timeline-rail" aria-hidden="true"></span>
+        <article class="education-entry">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <span class="timeline-label">ACADEMIC BACKGROUND</span>
+            <h3>Computer Science graduate</h3>
+            <p>A foundation for exploring artificial intelligence, machine learning, software development, and real-world intelligent systems.</p>
+        </article>
+        <div class="education-visual" aria-hidden="true"><span>CS</span><i class="fa-solid fa-atom"></i><b>IDEAS → SYSTEMS</b></div>
+    </div>
+</section>
+
+<section class="section experience" id="experience">
+    <span class="eyebrow">06 — Work in practice</span>
+    <h2>Project experience, built hands-on.</h2>
+    <p class="section-intro">The portfolio currently documents practical projects rather than employment history or awards. These are the areas represented by that work.</p>
+    <div class="experience-stream">
+        <article class="experience-thread">
+            <span class="thread-number">01</span>
+            <div><h3>Assistive computer vision</h3><p>Smart Navigation combines YOLOv8, TensorFlow Lite, OpenCV, Android, and voice guidance for obstacle awareness.</p></div>
+            <span class="thread-domain">VISION / MOBILE</span>
+        </article>
+        <article class="experience-thread">
+            <span class="thread-number">02</span>
+            <div><h3>Language tools for learning</h3><p>Smart Study Assistant uses Google FLAN-T5 for study summaries, MCQ generation, and AI-assisted career guidance.</p></div>
+            <span class="thread-domain">NLP / FLAN-T5</span>
+        </article>
+        <article class="experience-thread">
+            <span class="thread-number">03</span>
+            <div><h3>Applied recognition</h3><p>Handwritten Text Detection and Iris Flower Classification explore OCR and supervised machine learning.</p></div>
+            <span class="thread-domain">OCR / ML</span>
+        </article>
+    </div>
+</section>
+
 <!-- CONTACT SECTION -->
 <section class="section contact" id="contact">
-    <h2>Contact Me</h2>
+    <span class="eyebrow">07 — Start a conversation</span>
+    <h2>Let’s make something meaningful.</h2>
     <p>Want to get in touch? Fill the form below or use one of the direct contact buttons!</p>
 
     <!-- Contact Form -->
     <form action="mailto:asmahsp56@gmail.com" method="post" enctype="text/plain" class="contact-form">
-        <input type="text" name="Name" placeholder="Your Name" required>
-        <input type="email" name="Email" placeholder="Your Email" required>
-        <input type="text" name="Subject" placeholder="Subject" required>
-        <textarea name="Message" placeholder="Your Message" rows="6" required></textarea>
-        <button type="submit" class="btn primary">Send Message</button>
+        <label class="sr-only" for="contact-name">Your name</label>
+        <input id="contact-name" type="text" name="Name" placeholder="Your Name" required>
+        <label class="sr-only" for="contact-email">Your email</label>
+        <input id="contact-email" type="email" name="Email" placeholder="Your Email" required>
+        <label class="sr-only" for="contact-subject">Subject</label>
+        <input id="contact-subject" type="text" name="Subject" placeholder="Subject" required>
+        <label class="sr-only" for="contact-message">Your message</label>
+        <textarea id="contact-message" name="Message" placeholder="Your Message" rows="6" required></textarea>
+        <button type="submit" class="btn primary">Send a message <span aria-hidden="true">↗</span></button>
     </form>
 
     <!-- Direct Contact Buttons -->
     <div class="contact-buttons">
         <a href="mailto:asmahsp56@gmail.com" class="btn primary"><i class="fas fa-envelope"></i> Email Me</a>
-        <a href="https://www.linkedin.com/in/asma-ahmad-cs" target="_blank" class="btn secondary"><i class="fab fa-linkedin"></i> LinkedIn</a>
-        <a href="https://wa.me/923202630070" target="_blank" class="btn secondary"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        <a href="https://www.linkedin.com/in/asma-ahmad-cs" target="_blank" rel="noopener noreferrer" class="btn secondary"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://wa.me/923202630070" target="_blank" rel="noopener noreferrer" class="btn secondary"><i class="fab fa-whatsapp"></i> WhatsApp</a>
     </div>
 </section>
 
+</main>
 
 <footer>
     <p>© 2026 Asma Ahmad. All Rights Reserved.</p>
@@ -449,6 +687,9 @@ View Code
 
 <script src="tech-bg.js"></script>
 <script src="site-interactions.js"></script>
+<script type="module" src="neural-sphere.js"></script>
+<script type="module" src="skills-constellation.js"></script>
+<script src="portfolio-assistant.js"></script>
 
 </body>
 </html>
