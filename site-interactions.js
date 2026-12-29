@@ -42,6 +42,48 @@
     }
   }
 
+  /* ---- About identity constellation ---- */
+  const identityNodes = document.querySelectorAll('[data-identity-focus]');
+  const identityInsightTitle = document.getElementById('identity-insight-title');
+  const identityInsightText = document.getElementById('identity-insight-text');
+  const identityInsightLink = document.getElementById('identity-insight-link');
+  if (identityNodes.length && identityInsightTitle && identityInsightText && identityInsightLink) {
+    identityNodes.forEach((node) => {
+      node.addEventListener('click', () => {
+        identityNodes.forEach((item) => {
+          const selected = item === node;
+          item.classList.toggle('is-active', selected);
+          item.setAttribute('aria-pressed', String(selected));
+        });
+        identityInsightTitle.textContent = node.dataset.insightTitle;
+        identityInsightText.textContent = node.dataset.insightText;
+        identityInsightLink.href = node.dataset.insightHref;
+        identityInsightLink.textContent = node.dataset.insightLink;
+      });
+    });
+  }
+
+  const identityUniverse = document.querySelector('.identity-universe');
+  if (identityUniverse && !prefersReduced) {
+    identityUniverse.addEventListener('pointermove', (event) => {
+      if (event.pointerType !== 'mouse') return;
+      const bounds = identityUniverse.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+      const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+      identityUniverse.style.setProperty('--identity-shift-x', `${(x * 10).toFixed(1)}px`);
+      identityUniverse.style.setProperty('--identity-shift-y', `${(y * 10).toFixed(1)}px`);
+      identityUniverse.style.setProperty('--identity-network-x', `${(x * -5).toFixed(1)}px`);
+      identityUniverse.style.setProperty('--identity-network-y', `${(y * -5).toFixed(1)}px`);
+    }, { passive: true });
+
+    identityUniverse.addEventListener('pointerleave', () => {
+      identityUniverse.style.setProperty('--identity-shift-x', '0px');
+      identityUniverse.style.setProperty('--identity-shift-y', '0px');
+      identityUniverse.style.setProperty('--identity-network-x', '0px');
+      identityUniverse.style.setProperty('--identity-network-y', '0px');
+    }, { passive: true });
+  }
+
   /* ---- Scroll reveal for sections & cards ---- */
   const revealTargets = document.querySelectorAll('.section, .project-card, .project-detail');
   revealTargets.forEach((el) => el.classList.add('reveal'));
