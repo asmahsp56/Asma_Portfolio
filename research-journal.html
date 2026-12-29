@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#06060f">
+    <meta name="description" content="The Thinking Machine is Asma Ahmad's research notebook for learning, experiments, reflections, and ideas in artificial intelligence and computer vision.">
+    <meta property="og:title" content="The Thinking Machine — Asma Ahmad">
+    <meta property="og:description" content="Research, Experiments, Discoveries & Ideas.">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://asmahsp56.github.io/Asma_Portfolio/research-journal.html">
+    <title>The Thinking Machine — Research Journal by Asma Ahmad</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="journal.css">
+</head>
+<body class="journal-page" data-theme="dark">
+    <a class="journal-skip-link" href="#journal-main">Skip to journal content</a>
+    <div class="journal-progress-track" aria-hidden="true"><span id="reading-progress"></span></div>
+
+    <header class="journal-header">
+        <a class="journal-wordmark" href="research-journal.html" aria-label="The Thinking Machine home">
+            <span class="journal-wordmark-mark">TM</span>
+            <span>THE THINKING MACHINE<small>ASMA AHMAD / RESEARCH JOURNAL</small></span>
+        </a>
+        <nav class="journal-nav" aria-label="Journal navigation">
+            <a href="index.html#journal">Portfolio</a>
+            <a href="#entry-grid">Drafts</a>
+            <a href="#knowledge-graph">Knowledge map</a>
+            <button type="button" class="journal-theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Switch to light mode">
+                <span aria-hidden="true" class="theme-toggle-icon">◐</span><span data-theme-label>Light mode</span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="journal-main">
+        <section class="journal-hero" aria-labelledby="journal-title">
+            <div class="journal-hero-copy">
+                <p class="journal-kicker"><span class="journal-live-dot"></span> RESEARCH NOTEBOOK / 01</p>
+                <h1 id="journal-title">THE THINKING<br><span>MACHINE</span></h1>
+                <p class="journal-subtitle">Research, Experiments, Discoveries &amp; Ideas.</p>
+                <p class="journal-intro">A space to document how I learn, test ideas, reflect on projects, and explore questions in Artificial Intelligence and Computer Vision.</p>
+                <a class="journal-primary-link" href="#entry-grid">Explore the notebook <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="journal-hero-art" aria-hidden="true">
+                <svg class="journal-orbit-map" viewBox="0 0 480 440">
+                    <defs>
+                        <radialGradient id="journal-core-glow">
+                            <stop offset="0" stop-color="#ff2e93" stop-opacity=".48"></stop>
+                            <stop offset="1" stop-color="#a855f7" stop-opacity="0"></stop>
+                        </radialGradient>
+                    </defs>
+                    <circle class="journal-orbit-ring journal-orbit-ring-one" cx="240" cy="220" r="152"></circle>
+                    <ellipse class="journal-orbit-ring journal-orbit-ring-two" cx="240" cy="220" rx="190" ry="74"></ellipse>
+                    <ellipse class="journal-orbit-ring journal-orbit-ring-three" cx="240" cy="220" rx="92" ry="178"></ellipse>
+                    <path class="journal-orbit-link" d="M75 143 206 205M405 143 274 205M240 63v100M240 277v100"></path>
+                    <circle cx="240" cy="220" r="84" fill="url(#journal-core-glow)"></circle>
+                    <circle class="journal-orbit-core" cx="240" cy="220" r="48"></circle>
+                    <circle class="journal-orbit-node" cx="75" cy="143" r="6"></circle>
+                    <circle class="journal-orbit-node rose-node" cx="405" cy="143" r="6"></circle>
+                    <circle class="journal-orbit-node" cx="240" cy="63" r="5"></circle>
+                    <circle class="journal-orbit-node rose-node" cx="240" cy="377" r="5"></circle>
+                    <circle class="journal-orbit-signal" cx="150" cy="278" r="3"></circle>
+                    <circle class="journal-orbit-signal rose-node" cx="330" cy="166" r="3"></circle>
+                </svg>
+                <div class="journal-art-caption"><span>IDEA → QUESTION → EXPERIMENT</span><span>NO. 001</span></div>
+            </div>
+            <div class="journal-hero-stats" aria-label="Notebook status">
+                <div><strong id="journal-draft-count">—</strong><span>UNPUBLISHED DRAFTS</span></div>
+                <div><strong id="journal-published-count">—</strong><span>PUBLISHED ENTRIES</span></div>
+                <p>Drafts stay drafts until the work, sources, and reflections are ready.</p>
+            </div>
+        </section>
+
+        <section class="journal-featured-section" id="featured-entry" aria-labelledby="featured-heading">
+            <div class="journal-section-heading">
+                <span class="journal-section-kicker">PINNED NOTE / 01</span>
+                <h2 id="featured-heading">A question to think with.</h2>
+            </div>
+            <div id="featured-entry-slot" class="featured-entry-slot" aria-live="polite">
+                <p class="journal-loading">Opening the notebook…</p>
+            </div>
+        </section>
+
+        <section class="journal-library" id="entry-grid" aria-labelledby="library-title">
+            <div class="journal-section-heading journal-library-heading">
+                <div>
+                    <span class="journal-section-kicker">THE NOTEBOOK INDEX</span>
+                    <h2 id="library-title">Ideas in progress.</h2>
+                </div>
+                <p>Every item below is an unpublished draft. No results, dates, or citations are implied.</p>
+            </div>
+            <div class="journal-tools">
+                <label class="journal-search">
+                    <span class="sr-only">Search title, topic, or technology</span>
+                    <span class="journal-search-icon" aria-hidden="true">⌕</span>
+                    <input type="search" id="journal-search" placeholder="Search title, topic, technology…" autocomplete="off">
+                    <button type="button" id="journal-search-clear" aria-label="Clear search" hidden>×</button>
+                </label>
+                <div class="journal-filters" id="journal-filters" role="group" aria-label="Filter by journal category"></div>
+            </div>
+            <p class="journal-results-status" id="journal-results-status" role="status" aria-live="polite"></p>
+            <div class="journal-entry-grid" id="journal-entries">
+                <p class="journal-loading">Loading draft index…</p>
+            </div>
+        </section>
+
+        <section class="journal-timeline-section" id="journal-timeline" aria-labelledby="timeline-title">
+            <div class="journal-section-heading">
+                <span class="journal-section-kicker">CHRONOLOGY / PUBLICATION RECORD</span>
+                <h2 id="timeline-title">The research timeline.</h2>
+            </div>
+            <div class="journal-timeline" id="journal-timeline-content" aria-live="polite">
+                <p class="journal-loading">Loading timeline…</p>
+            </div>
+        </section>
+
+        <section class="journal-graph-section" id="knowledge-graph" aria-labelledby="graph-title">
+            <div class="journal-section-heading">
+                <span class="journal-section-kicker">CONNECTIONS / 01</span>
+                <h2 id="graph-title">A map of related questions.</h2>
+                <p>Follow the links between notebook drafts, topics, and the projects they may connect to.</p>
+            </div>
+            <div class="journal-graph" id="journal-graph">
+                <p class="journal-loading">Building the knowledge map…</p>
+            </div>
+        </section>
+
+        <section class="journal-exploring" id="currently-exploring" aria-labelledby="exploring-title">
+            <div>
+                <span class="journal-section-kicker">CURRENTLY EXPLORING</span>
+                <h2 id="exploring-title">Questions, not claims.</h2>
+                <p>These are active interests, not completed research or published findings.</p>
+            </div>
+            <ul>
+                <li><span>01</span>Industrial defect detection</li>
+                <li><span>02</span>Lightweight computer vision</li>
+                <li><span>03</span>Intelligent perception</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="journal-footer">
+        <a href="index.html#journal">← Back to Asma’s portfolio</a>
+        <span>THE THINKING MACHINE / RESEARCH JOURNAL</span>
+    </footer>
+
+    <noscript><p class="journal-noscript">Enable JavaScript to search and explore the journal index. Draft content remains in the linked Markdown files.</p></noscript>
+    <script src="research-journal.js" defer></script>
+</body>
+</html>
