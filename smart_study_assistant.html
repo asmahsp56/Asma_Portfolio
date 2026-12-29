@@ -6,6 +6,8 @@
     <title>Smart Study Assistant | Asma Ahmad</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Asma Ahmad’s Smart Study Assistant, a Flask learning application using Google FLAN-T5 for summaries, MCQs, and career guidance.">
+    <meta name="theme-color" content="#06060f">
 
     <link rel="stylesheet" href="style.css">
 
@@ -16,39 +18,45 @@
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
-<body>
+<body class="project-page project-smart-study">
 
 <canvas id="techCanvas"></canvas>
+
+<a class="skip-link" href="#project-main">Skip to project content</a>
 
 <div class="floating-social">
   <div class="social-line"></div>
   <a href="mailto:asmahsp56@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
-  <a href="https://www.linkedin.com/in/asma-ahmad-cs" target="_blank" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-  <a href="https://github.com/asmahsp56" target="_blank" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
-  <a href="https://wa.me/923202630070" target="_blank" title="WhatsApp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <a href="https://www.linkedin.com/in/asma-ahmad-cs" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+  <a href="https://github.com/asmahsp56" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+  <a href="https://wa.me/923202630070" target="_blank" rel="noopener noreferrer" title="WhatsApp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 </div>
 
 <a href="#" id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
 
 
-<nav class="navbar">
+<nav class="navbar" aria-label="Main navigation">
 
-    <div class="logo">Asma Ahmad</div>
+    <a class="logo" href="index.html">Asma Ahmad<span class="logo-mark"> / AI</span></a>
 
     <ul>
-
-        <li><a href="index.html">Home</a></li>
-
+        <li><a href="index.html#top">Home</a></li>
+        <li><a href="index.html#research">Research</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
     </ul>
 
 </nav>
 
+<main id="project-main">
 
 <section class="project-detail">
 
 <h2>Smart Study Assistant</h2>
 
 <img src="images/smart.png"
+alt="Smart Study Assistant application interface"
+loading="lazy"
 style="width:100%; border-radius:20px; margin:30px 0;">
 
 <p>
@@ -186,20 +194,11 @@ User uploads a study document (PDF, DOCX, or TXT) → The backend extracts the t
 
 <a href="https://github.com/asmahsp56/smart_study_assistant"
 target="_blank"
+rel="noopener noreferrer"
 class="btn primary">
 
 <i class="fab fa-github"></i>
 View Source Code
-
-</a>
-
-&nbsp;&nbsp;
-
-<a href="#"
-class="btn secondary">
-
-<i class="fas fa-globe"></i>
-Live Demo (Coming Soon)
 
 </a>
 
@@ -214,6 +213,7 @@ Back to Portfolio
 </a>
 
 </section>
+</main>
 
 <footer>
 
@@ -223,6 +223,8 @@ Back to Portfolio
 
 <script src="tech-bg.js"></script>
 <script src="site-interactions.js"></script>
+<script src="assistant-config.js"></script>
+<script src="portfolio-assistant.js"></script>
 
 </body>
 
