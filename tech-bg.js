@@ -6,6 +6,10 @@
 (function () {
   const canvas = document.getElementById('techCanvas');
   if (!canvas) return;
+  if (
+    document.body.classList.contains('portfolio-home') ||
+    document.body.classList.contains('project-page')
+  ) return;
   const ctx = canvas.getContext('2d');
 
   let width, height, dpr;
