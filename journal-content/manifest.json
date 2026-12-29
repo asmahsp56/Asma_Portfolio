@@ -1,0 +1,86 @@
+{
+  "title": "The Thinking Machine",
+  "subtitle": "Research, Experiments, Discoveries & Ideas.",
+  "featuredSlug": "beyond-object-detection",
+  "categories": [
+    "Research Diaries",
+    "AI Experiments",
+    "Paper Reflections",
+    "Lessons from Building",
+    "Ideas & Hypotheses",
+    "Learning Notes",
+    "Future Perspectives"
+  ],
+  "entries": [
+    {
+      "slug": "beyond-object-detection",
+      "title": "Beyond Object Detection: Exploring Intelligent Visual Perception.",
+      "category": "Research Diaries",
+      "tags": ["Computer Vision", "Object Detection", "Intelligent Perception"],
+      "status": "draft",
+      "publishedAt": null,
+      "updatedAt": null,
+      "excerpt": "An unpublished outline for exploring how computer vision might extend beyond object detection toward broader visual perception. No findings or citations have been added.",
+      "content": "journal-content/beyond-object-detection.md",
+      "cover": null,
+      "seoTitle": "Beyond Object Detection — Draft | Asma Ahmad",
+      "seoDescription": "Unpublished research-diary draft about intelligent visual perception."
+    },
+    {
+      "slug": "smart-navigation-lessons",
+      "title": "What I Learned Building a Smart Navigation System.",
+      "category": "Lessons from Building",
+      "tags": ["Smart Navigation", "Android", "GPS", "YOLO", "Computer Vision"],
+      "status": "draft",
+      "publishedAt": null,
+      "updatedAt": null,
+      "excerpt": "A draft notebook for documenting verified design choices and lessons from a collaborative Final Year Project. Personal reflections remain to be added.",
+      "content": "journal-content/smart-navigation-lessons.md",
+      "cover": null,
+      "seoTitle": "Smart Navigation Project Lessons — Draft | Asma Ahmad",
+      "seoDescription": "Unpublished draft about Asma Ahmad's collaborative Smart Navigation project."
+    },
+    {
+      "slug": "lightweight-industrial-vision",
+      "title": "Exploring Lightweight AI for Industrial Defect Detection.",
+      "category": "AI Experiments",
+      "tags": ["Industrial Defect Detection", "Lightweight AI", "Computer Vision"],
+      "status": "draft",
+      "publishedAt": null,
+      "updatedAt": null,
+      "excerpt": "An exploration draft about industrial defect detection and lightweight computer-vision systems. No experiments or results are recorded.",
+      "content": "journal-content/lightweight-industrial-vision.md",
+      "cover": null,
+      "seoTitle": "Lightweight AI for Defect Detection — Draft | Asma Ahmad",
+      "seoDescription": "Unpublished exploration of lightweight AI and industrial defect detection."
+    },
+    {
+      "slug": "understanding-yolo",
+      "title": "Understanding YOLO: From Images to Intelligent Predictions.",
+      "category": "Learning Notes",
+      "tags": ["YOLO", "Computer Vision", "Object Detection", "Learning Notes"],
+      "status": "draft",
+      "publishedAt": null,
+      "updatedAt": null,
+      "excerpt": "A learning-note outline for a carefully sourced explanation of YOLO. Model details and references still need verification.",
+      "content": "journal-content/understanding-yolo.md",
+      "cover": null,
+      "seoTitle": "Understanding YOLO — Draft Learning Note | Asma Ahmad",
+      "seoDescription": "Unpublished learning-note draft about YOLO and computer vision."
+    },
+    {
+      "slug": "smarter-industrial-inspection",
+      "title": "Can Computer Vision Make Industrial Inspection Smarter?",
+      "category": "Ideas & Hypotheses",
+      "tags": ["Industrial Inspection", "Computer Vision", "Hypothesis"],
+      "status": "draft",
+      "publishedAt": null,
+      "updatedAt": null,
+      "excerpt": "An unpublished hypothesis draft about possible roles for computer vision in industrial inspection. It contains prompts, not findings.",
+      "content": "journal-content/smarter-industrial-inspection.md",
+      "cover": null,
+      "seoTitle": "Computer Vision for Industrial Inspection — Draft | Asma Ahmad",
+      "seoDescription": "Unpublished hypothesis draft on computer vision for industrial inspection."
+    }
+  ]
+}
