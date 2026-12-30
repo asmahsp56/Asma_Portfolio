@@ -4,6 +4,87 @@
 (function () {
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* ---- Responsive primary navigation ---- */
+  const menuToggle = document.querySelector('.nav-menu-toggle');
+  const primaryNavigation = document.getElementById('primary-navigation');
+  if (menuToggle && primaryNavigation) {
+    function setMenuOpen(open) {
+      menuToggle.setAttribute('aria-expanded', String(open));
+      primaryNavigation.classList.toggle('is-open', open);
+      menuToggle.querySelector('span').textContent = open ? 'Close' : 'Explore';
+      menuToggle.querySelector('i').className = open
+        ? 'fa-solid fa-xmark'
+        : 'fa-solid fa-bars';
+    }
+
+    menuToggle.addEventListener('click', () => {
+      setMenuOpen(menuToggle.getAttribute('aria-expanded') !== 'true');
+    });
+    primaryNavigation.addEventListener('click', (event) => {
+      if (event.target.closest('a')) setMenuOpen(false);
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
+        setMenuOpen(false);
+        menuToggle.focus();
+      }
+    });
+    window.matchMedia('(min-width: 901px)').addEventListener('change', (event) => {
+      if (event.matches) setMenuOpen(false);
+    });
+  }
+
+  /* ---- Museum journey progress and active gallery ---- */
+  const progressPanel = document.querySelector('.museum-progress');
+  const progressTrack = progressPanel && progressPanel.querySelector('[role="progressbar"]');
+  const progressLabel = document.getElementById('museum-progress-label');
+  const progressCount = document.getElementById('museum-progress-count');
+  if (progressPanel && progressTrack && progressLabel && progressCount) {
+    const galleries = [
+      { id: 'top', name: 'THE ENTRANCE', count: '00 / 06', progress: 0 },
+      { id: 'about', name: 'GALLERY 01 · STORY', count: '01 / 06', progress: 16.67 },
+      { id: 'skills', name: 'GALLERY 02 · TECHNOLOGY', count: '02 / 06', progress: 33.33 },
+      { id: 'projects', name: 'GALLERY 03 · INNOVATION', count: '03 / 06', progress: 50 },
+      { id: 'research', name: 'GALLERY 04 · OBSERVATORY', count: '04 / 06', progress: 66.67 },
+      { id: 'journal', name: 'GALLERY 05 · ARCHIVES', count: '05 / 06', progress: 83.33 },
+      { id: 'achievements', name: 'GALLERY 06 · MILESTONES', count: '06 / 06', progress: 100 },
+      { id: 'contact', name: 'THE EXIT', count: 'EXIT / 06', progress: 100 }
+    ];
+    let progressFrame = 0;
+
+    function updateMuseumProgress() {
+      progressFrame = 0;
+      const threshold = window.innerHeight * 0.42;
+      let activeGallery = galleries[0];
+      galleries.forEach((gallery) => {
+        const section = document.getElementById(gallery.id);
+        if (section && section.getBoundingClientRect().top <= threshold) activeGallery = gallery;
+      });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        activeGallery = galleries[galleries.length - 1];
+      }
+
+      progressLabel.textContent = activeGallery.name;
+      progressCount.textContent = activeGallery.count;
+      progressTrack.setAttribute('aria-valuenow', String(Math.round(activeGallery.progress)));
+      progressTrack.style.setProperty('--museum-progress', `${activeGallery.progress}%`);
+      progressTrack.style.setProperty('--museum-progress-ratio', String(activeGallery.progress / 100));
+      primaryNavigation?.querySelectorAll('a[aria-current="location"]').forEach((link) => {
+        link.removeAttribute('aria-current');
+      });
+      const activeLink = primaryNavigation?.querySelector(`a[href="#${activeGallery.id}"]`);
+      if (activeLink) activeLink.setAttribute('aria-current', 'location');
+    }
+
+    function scheduleProgressUpdate() {
+      if (!progressFrame) progressFrame = window.requestAnimationFrame(updateMuseumProgress);
+    }
+
+    window.addEventListener('scroll', scheduleProgressUpdate, { passive: true });
+    window.addEventListener('resize', scheduleProgressUpdate, { passive: true });
+    updateMuseumProgress();
+  }
+
   /* ---- Typing role animation ---- */
   const typerEl = document.getElementById('roleTyper');
   if (typerEl) {
