@@ -95,7 +95,7 @@
       <header class="assistant-header">
         <span class="assistant-avatar" aria-hidden="true"><i class="fa-solid fa-atom"></i></span>
         <div class="assistant-heading">
-          <h2 id="assistant-title">Asma’s portfolio guide</h2>
+          <h2 id="assistant-title">The museum library · Asma’s guide</h2>
           <p class="assistant-status"></p>
         </div>
         <button class="assistant-close" type="button" aria-label="Close assistant">×</button>
