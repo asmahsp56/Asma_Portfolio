@@ -24,10 +24,10 @@ if (canvas && stage && !reducedMotion) {
     const planet = new THREE.Mesh(
       new THREE.SphereGeometry(0.82, compactLayout ? 24 : 36, compactLayout ? 18 : 26),
       new THREE.MeshStandardMaterial({
-        color: 0x142d35,
+        color: 0x432b32,
         metalness: 0.62,
         roughness: 0.48,
-        emissive: 0x1d6656,
+        emissive: 0x55323b,
         emissiveIntensity: 0.7
       })
     );
@@ -35,14 +35,14 @@ if (canvas && stage && !reducedMotion) {
 
     const planetGrid = new THREE.LineSegments(
       new THREE.WireframeGeometry(new THREE.SphereGeometry(0.835, 20, 14)),
-      new THREE.LineBasicMaterial({ color: 0x64e6c2, transparent: true, opacity: 0.24 })
+      new THREE.LineBasicMaterial({ color: 0xa78752, transparent: true, opacity: 0.24 })
     );
     sphere.add(planetGrid);
-    scene.add(new THREE.AmbientLight(0x8ddfca, 1.15));
-    const roseLight = new THREE.PointLight(0xa5f3dc, 28, 8);
+    scene.add(new THREE.AmbientLight(0xd1bc91, 1.15));
+    const roseLight = new THREE.PointLight(0xd1bc91, 18, 8);
     roseLight.position.set(-2.2, 1.8, 2.8);
     scene.add(roseLight);
-    const violetLight = new THREE.PointLight(0x64e6c2, 32, 8);
+    const violetLight = new THREE.PointLight(0xa78752, 20, 8);
     violetLight.position.set(2.4, -1.6, -1.4);
     scene.add(violetLight);
 
@@ -102,7 +102,7 @@ if (canvas && stage && !reducedMotion) {
     sphere.add(new THREE.Points(
       satelliteGeometry,
       new THREE.PointsMaterial({
-        color: 0xa5f3dc,
+        color: 0xd1bc91,
         size: 0.018,
         transparent: true,
         opacity: 0.64,
@@ -113,7 +113,7 @@ if (canvas && stage && !reducedMotion) {
     const linkGeometry = new THREE.BufferGeometry();
     linkGeometry.setAttribute('position', new THREE.Float32BufferAttribute(links, 3));
     const linkLines = new THREE.LineSegments(linkGeometry, new THREE.LineBasicMaterial({
-      color: 0x64e6c2,
+      color: 0xa78752,
       transparent: true,
       opacity: 0.26,
       blending: THREE.AdditiveBlending
@@ -122,11 +122,11 @@ if (canvas && stage && !reducedMotion) {
 
     const core = new THREE.Mesh(
       new THREE.SphereGeometry(0.52, 24, 18),
-      new THREE.MeshBasicMaterial({ color: 0xa5f3dc, transparent: true, opacity: 0.045 })
+      new THREE.MeshBasicMaterial({ color: 0xd1bc91, transparent: true, opacity: 0.045 })
     );
     sphere.add(core);
     const orbitMaterial = new THREE.MeshBasicMaterial({
-      color: 0x64e6c2,
+      color: 0xa78752,
       transparent: true,
       opacity: 0.2
     });
@@ -135,7 +135,7 @@ if (canvas && stage && !reducedMotion) {
     sphere.add(orbitA);
     const orbitB = new THREE.Mesh(
       new THREE.TorusGeometry(1.48, 0.002, 5, 120),
-      new THREE.MeshBasicMaterial({ color: 0xa5f3dc, transparent: true, opacity: 0.16 })
+      new THREE.MeshBasicMaterial({ color: 0xd1bc91, transparent: true, opacity: 0.16 })
     );
     orbitB.rotation.set(1.78, 0.45, 0.58);
     sphere.add(orbitB);
