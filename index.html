@@ -2,30 +2,39 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Asma Ahmad — AI, Machine Learning &amp; Computer Vision</title>
+    <title>THE DIGITAL MUSEUM OF ASMA AHMAD — A Journey Through Creativity, Intelligence &amp; Innovation</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Asma Ahmad is a computer science graduate exploring artificial intelligence, machine learning, computer vision, and intelligent systems through practical software projects.">
-    <meta name="theme-color" content="#091A20">
+    <meta name="theme-color" content="#f5efe5">
     <link rel="canonical" href="https://asmahsp56.github.io/Asma_Portfolio/">
-    <meta property="og:title" content="Asma Ahmad — AI, Machine Learning &amp; Computer Vision">
-    <meta property="og:description" content="Research-minded AI and computer vision developer building intelligent systems for real-world use.">
+    <meta property="og:title" content="The Digital Museum of Asma Ahmad — A Journey Through Creativity, Intelligence &amp; Innovation">
+    <meta property="og:description" content="A curated journey through Asma Ahmad’s work in artificial intelligence, computer vision, and intelligent systems.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://asmahsp56.github.io/Asma_Portfolio/">
     <meta property="og:image" content="https://asmahsp56.github.io/Asma_Portfolio/images/asma.jpg">
 
     <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="museum.css">
 </head>
-<body class="portfolio-home">
+<body class="portfolio-home museum-home" data-theme="light">
 
 <canvas id="techCanvas"></canvas>
 
 <a class="skip-link" href="#main-content">Skip to content</a>
+
+<aside class="museum-progress" aria-label="Museum gallery progress">
+  <span class="museum-progress-label" id="museum-progress-label">THE ENTRANCE</span>
+  <div class="museum-progress-track" role="progressbar" aria-label="Journey through the museum" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <span></span>
+  </div>
+  <span class="museum-progress-count" id="museum-progress-count">00 / 06</span>
+</aside>
 
 <div class="floating-social">
   <div class="social-line"></div>
@@ -40,20 +49,18 @@
 
 <!-- NAVBAR -->
 <nav class="navbar" aria-label="Main navigation">
-    <a class="logo" href="#top" aria-label="Asma Ahmad, back to top">Asma Ahmad<span class="logo-mark"> / AI</span></a>
-    <ul>
-        <li><a href="#top">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#lab">AI Lab</a></li>
-        <li><a href="#vision2030">Roadmap</a></li>
-        <li><a href="#library">Library</a></li>
-        <li><a href="#journal">Journal</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#contact">Contact</a></li>
+    <a class="logo" href="#top" aria-label="The Digital Museum of Asma Ahmad, back to entrance">THE DIGITAL MUSEUM<span class="logo-mark"> / ASMA AHMAD</span></a>
+    <button class="nav-menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">
+        <span>Explore</span><i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+    <ul id="primary-navigation">
+        <li><a href="#about">01&nbsp; Story</a></li>
+        <li><a href="#skills">02&nbsp; Technology</a></li>
+        <li><a href="#projects">03&nbsp; Innovation</a></li>
+        <li><a href="#research">04&nbsp; Observatory</a></li>
+        <li><a href="#journal">05&nbsp; Archives</a></li>
+        <li><a href="#achievements">06&nbsp; Milestones</a></li>
+        <li><a href="#contact">Exit</a></li>
     </ul>
 </nav>
 
@@ -63,14 +70,15 @@
         <div class="hero-text">
             <div class="hero-intro">
                 <img src="images/asma.jpg" alt="Portrait of Asma Ahmad" class="profile-photo">
-                <span class="eyebrow">Independent mind · Intelligent systems</span>
+                <span class="eyebrow">A journey through creativity, intelligence &amp; innovation</span>
             </div>
-            <h1>Building intelligence<br><span>for the real world.</span></h1>
+            <p class="museum-title">THE DIGITAL MUSEUM<br><span>OF ASMA AHMAD</span></p>
+            <h1>Creativity.<br><span>Intelligence. Innovation.</span></h1>
             <div class="hero-role"><span class="role-label">AREAS OF INTEREST</span><div class="role-typer" id="roleTyper" aria-label="Artificial Intelligence and Computer Vision"></div></div>
-            <p class="hero-lede">I’m Asma Ahmad, a computer science graduate working at the intersection of AI, machine learning, and computer vision. I turn research-minded curiosity into practical tools—from assistive mobile vision to language-powered learning.</p>
+            <p class="hero-lede">A computer science graduate exploring artificial intelligence, machine learning, and computer vision. Step inside a collection of practical projects, emerging questions, and ideas still taking shape.</p>
             <div class="hero-buttons">
-                <a href="#projects" class="btn primary">Explore selected work <span aria-hidden="true">↗</span></a>
-                <a href="Asma_Ahmad_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">View résumé <span aria-hidden="true">↗</span></a>
+                <a href="#about" class="btn primary museum-entry-link">Enter my world <span aria-hidden="true">↗</span></a>
+                <a href="Asma_Ahmad_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">Open the résumé <span aria-hidden="true">↗</span></a>
             </div>
             <div class="tech-badges">
                 <span><i class="fa-brands fa-python"></i> Python</span>
@@ -81,7 +89,7 @@
                 <span><i class="fa-solid fa-diagram-project"></i> Scikit-learn</span>
             </div>
         </div>
-        <div class="hero-visual" aria-label="Interactive three-dimensional neural network visualization">
+        <div class="hero-visual" role="img" aria-label="Interactive three-dimensional neural network visualization">
             <div class="visual-orbit orbit-one"></div>
             <div class="visual-orbit orbit-two"></div>
             <div class="visual-crosshair crosshair-one"></div>
@@ -90,11 +98,11 @@
             <span class="universe-tag tag-ml" aria-hidden="true">ML</span>
             <span class="universe-tag tag-cv" aria-hidden="true">CV</span>
             <canvas id="neuralSphere" aria-hidden="true"></canvas>
-            <div class="visual-caption"><span class="live-dot"></span> A NETWORK IN MOTION</div>
-            <span class="visual-coordinate">AI · CV · SYSTEMS</span>
+            <div class="visual-caption"><span class="live-dot"></span> A STUDY IN MACHINE PERCEPTION</div>
+            <span class="visual-coordinate">EXHIBIT 00 · INTELLIGENCE</span>
         </div>
     </div>
-    <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+    <a class="scroll-cue" href="#about"><span></span> ENTER THE COLLECTION</a>
 </header>
 
 <main id="main-content">
@@ -102,8 +110,8 @@
 <section class="section about identity-section" id="about" aria-labelledby="about-title">
     <header class="identity-heading">
         <div>
-            <span class="eyebrow">01 — The person behind the models</span>
-            <h2 id="about-title">BEHIND THE<br><span>INTELLIGENCE</span></h2>
+            <span class="eyebrow">Gallery 01 · Portraits &amp; beginnings</span>
+            <h2 id="about-title">A STORY<br><span>IN PROGRESS</span></h2>
         </div>
         <p class="identity-deck">
             I’m Asma, a Computer Science graduate drawn to Artificial Intelligence,
@@ -230,8 +238,8 @@
 <section class="section research research-universe" id="research" aria-labelledby="research-title">
     <header class="research-universe-heading">
         <div>
-            <span class="eyebrow">02 — Questions worth exploring</span>
-            <h2 id="research-title">THE RESEARCH<br><span>UNIVERSE</span></h2>
+            <span class="eyebrow">Gallery 04 · Questions &amp; horizons</span>
+            <h2 id="research-title">THE RESEARCH<br><span>OBSERVATORY</span></h2>
         </div>
         <p class="section-intro">A map of established interests and exploratory directions. These are questions I’m drawn to—not claims of completed research.</p>
     </header>
@@ -266,8 +274,8 @@
 <section class="section skills" id="skills">
 
 <div class="ecosystem-heading">
-    <span class="eyebrow">03 — Connected disciplines</span>
-    <h2>THE INTELLIGENCE ECOSYSTEM</h2>
+    <span class="eyebrow">Gallery 02 · The instruments of inquiry</span>
+    <h2>THE TECHNOLOGY EXHIBITION</h2>
     <p class="section-intro">Explore the languages, models, vision systems, and tools that connect Asma’s technical work.</p>
 </div>
 
@@ -335,9 +343,9 @@
 <!-- PROJECTS SECTION -->
 <section class="section projects" id="projects">
 
-<span class="eyebrow">04 — From idea to application</span>
-<h2>Main Projects</h2>
-<p class="section-intro">Selected work spanning applied AI, assistive technology, and real-world digital experiences.</p>
+<span class="eyebrow">Gallery 03 · Objects made to be useful</span>
+<h2>The Innovation Gallery</h2>
+<p class="section-intro">Each exhibit pairs real work with the problem it explores, the documented approach, and its source. Step closer to discover the projects.</p>
 
 <!-- ================= JS Feeds & Fodders Business Website ================= -->
 
@@ -373,16 +381,15 @@ export availability.
 
 <!-- ================= Smart Study Assistant ================= -->
 
-<div class="project-card">
+<div class="project-card featured-case-study featured-case-study--reverse exhibit-study">
 
-<h3>🧠 Smart Study Assistant (AI Powered)</h3>
+<h3>Smart Study Assistant</h3>
 <img src="images/smart.png" alt="Smart Study Assistant project interface" loading="lazy">
 
-<p>
-An AI-powered educational web application that automatically summarizes study material,
-generates intelligent MCQs, and provides AI-assisted career guidance using
-Google's FLAN-T5 pretrained language model.
-</p>
+<div class="exhibit-description">
+<p><strong>QUESTION</strong> How might students work more efficiently with their own study materials?</p>
+<p><strong>APPROACH</strong> A Flask application uses Google FLAN-T5 to summarize study material, generate MCQs, and offer AI-assisted career guidance.</p>
+</div>
 <div class="tag-list">
 <span>FLAN-T5</span>
 <span>Flask</span>
@@ -393,14 +400,14 @@ Google's FLAN-T5 pretrained language model.
 
 <div class="project-buttons">
 <a href="smart_study_assistant.html" class="btn primary">
-<i class="fas fa-eye"></i> View Project
+<i class="fas fa-eye"></i> Explore exhibit
 </a>
 
 <a href="https://github.com/asmahsp56/smart_study_assistant"
 target="_blank"
 rel="noopener noreferrer"
 class="btn secondary">
-<i class="fab fa-github"></i> View Code
+<i class="fab fa-github"></i> Source archive
 </a>
 
 </div>
@@ -410,15 +417,15 @@ class="btn secondary">
 
 <!-- ================= Smart Navigation ================= -->
 
-<div class="project-card">
+<div class="project-card featured-case-study exhibit-navigation">
 
-<h3>🚶 Smart Navigation System for Visually Impaired</h3>
+<h3>Smart Navigation for Visually Impaired Users</h3>
 <img src="images/smart_navigation.jpg" alt="Smart Navigation System for Visually Impaired project" loading="lazy">
 
-<p>
-AI-powered Android application that assists visually impaired users through
-GPS guidance and real-time obstacle detection with YOLOv8 and TensorFlow Lite.
-</p>
+<div class="exhibit-description">
+<p><strong>QUESTION</strong> How can assistive navigation help someone understand obstacles nearby?</p>
+<p><strong>APPROACH</strong> This collaborative Final Year Project combines GPS guidance, YOLOv8-based object detection, TensorFlow Lite, OpenCV, and voice feedback in an Android app.</p>
+</div>
 <div class="tag-list">
 <span>YOLOv8</span>
 <span>TensorFlow Lite</span>
@@ -430,18 +437,36 @@ GPS guidance and real-time obstacle detection with YOLOv8 and TensorFlow Lite.
 <div class="project-buttons">
 
 <a href="smart_navigation.html" class="btn primary">
-<i class="fas fa-eye"></i> View Project
+<i class="fas fa-eye"></i> Explore exhibit
 </a>
 
 <a href="https://github.com/asmahsp56/smart-navigation-for-visually-impaired"
 target="_blank"
 rel="noopener noreferrer"
 class="btn secondary">
-<i class="fab fa-github"></i> View Code
+<i class="fab fa-github"></i> Source archive
 </a>
 
 </div>
 
+</div>
+
+<!-- ================= AI Resume Analyzer archive entry ================= -->
+
+<div class="project-card featured-case-study resume-analyzer-exhibit">
+<div class="resume-art" role="img" aria-label="Archival label awaiting verified AI Resume Analyzer project information">
+    <span class="resume-art-index">UNVERIFIED ARCHIVE / 03</span>
+    <strong>CV<br>↗</strong>
+    <span>EXHIBIT LABEL TO BE COMPLETED</span>
+</div>
+<h3>AI Resume Analyzer</h3>
+<p>The current portfolio and public project archive do not include a verified description or dedicated repository for this project title. This exhibit is reserved for its real details; no technologies, features, or results are assumed.</p>
+<div class="tag-list"><span>Details not yet documented</span><span>No project claims added</span></div>
+<div class="project-buttons">
+<a href="https://github.com/asmahsp56" target="_blank" rel="noopener noreferrer" class="btn secondary">
+<i class="fab fa-github" aria-hidden="true"></i> Browse GitHub archive
+</a>
+</div>
 </div>
 
 
@@ -591,7 +616,7 @@ class="btn secondary">
 
 
 
-<h2 class="other-projects-heading">Other Projects</h2>
+<h2 class="other-projects-heading">Further objects in the collection</h2>
 
 <div class="project-card">
 
@@ -620,8 +645,8 @@ View Code
 <section class="section project-autopsy" id="project-autopsy" aria-labelledby="project-autopsy-title">
     <header class="autopsy-heading">
         <div>
-            <span class="eyebrow">05 — Engineering notes</span>
-            <h2 id="project-autopsy-title">PROJECT<br><span>AUTOPSY</span></h2>
+            <span class="eyebrow">Gallery 03 · Curator’s notes</span>
+            <h2 id="project-autopsy-title">INSIDE THE<br><span>EXHIBITS</span></h2>
         </div>
         <p class="section-intro">A closer look at the problem, documented approach, and known constraints behind real portfolio projects. Individual contributions are only stated where the project record supports them.</p>
     </header>
@@ -654,8 +679,8 @@ View Code
 
 <section class="section vision-roadmap" id="vision2030" aria-labelledby="vision-title">
     <header class="vision-heading">
-        <span class="eyebrow">06 — A direction, not a promise</span>
-        <h2 id="vision-title">RESEARCH VISION <span>2030</span></h2>
+        <span class="eyebrow">Gallery 04 · Questions on the horizon</span>
+        <h2 id="vision-title">THE RESEARCH OBSERVATORY</h2>
         <p class="section-intro">A living map of what I know, what I’m exploring, and questions I may pursue. The future-facing items are interests—not completed systems or scheduled milestones.</p>
     </header>
     <div class="vision-axis" aria-label="Exploratory research roadmap">
@@ -682,7 +707,7 @@ View Code
 
 <section class="section research-library" id="library" aria-labelledby="library-title">
     <header class="library-heading">
-        <div><span class="eyebrow">07 — Sources, notes, and artifacts</span><h2 id="library-title">DIGITAL RESEARCH LIBRARY</h2></div>
+        <div><span class="eyebrow">Museum library · Project records &amp; notes</span><h2 id="library-title">THE MUSEUM LIBRARY</h2></div>
         <p class="section-intro">A small, honest index of the material currently available in this portfolio. Drafts are labeled as drafts; no papers or datasets are implied.</p>
     </header>
     <div class="library-columns">
@@ -713,7 +738,7 @@ View Code
 
 <section class="section ai-lab" id="lab" aria-labelledby="lab-title">
     <header class="lab-heading">
-        <div><span class="eyebrow">08 — A small, honest prototype</span><h2 id="lab-title">THE COMPUTER VISION LAB</h2></div>
+        <div><span class="eyebrow">Gallery 04 · Interactive study</span><h2 id="lab-title">THE VISION STUDY ROOM</h2></div>
         <p class="section-intro">Local image preview only. No detection model is connected, and this prototype does not produce predictions, labels, or accuracy scores.</p>
     </header>
     <div class="lab-workbench">
@@ -739,14 +764,14 @@ View Code
 
 <section class="section journal-preview" id="journal" aria-labelledby="journal-preview-title">
     <div class="journal-preview-topline">
-        <span class="eyebrow">Research notebook / 01</span>
-        <span class="journal-preview-index">THE THINKING MACHINE · FIELD NOTES</span>
+        <span class="eyebrow">Gallery 05 · Personal archives</span>
+        <span class="journal-preview-index">THE THINKING MACHINE · WORK IN PROGRESS</span>
     </div>
     <div class="journal-preview-layout">
         <div class="journal-preview-copy">
             <h2 id="journal-preview-title">THE THINKING<br><span>MACHINE</span></h2>
-            <p class="journal-preview-subtitle">Research, Experiments, Discoveries &amp; Ideas.</p>
-            <p class="journal-preview-description">A workbench for documenting learning, technical experiments, research reflections, and questions in AI and Computer Vision.</p>
+            <p class="journal-preview-subtitle">Research notes, experiments, discoveries &amp; ideas.</p>
+            <p class="journal-preview-description">A living notebook for learning in public. Five unpublished drafts explore vision, navigation, lightweight models, YOLO, and inspection questions—open for revision, not presented as published research.</p>
             <a class="journal-preview-link" href="research-journal.html">Explore the research journal <span aria-hidden="true">↗</span></a>
         </div>
         <div class="journal-preview-signal" aria-label="The journal currently contains five unpublished drafts and no published articles">
@@ -760,7 +785,7 @@ View Code
 </section>
 
 <section class="section education" id="education">
-    <span class="eyebrow">09 — Foundations</span>
+    <span class="eyebrow">Gallery 06 · Academic foundation</span>
     <h2>Curiosity, shaped by computer science.</h2>
     <p class="section-intro">My academic foundation, without adding a graduation year that has not been provided.</p>
     <div class="education-timeline">
@@ -776,7 +801,7 @@ View Code
 </section>
 
 <section class="section experience" id="experience">
-    <span class="eyebrow">10 — Work in practice</span>
+    <span class="eyebrow">Gallery 06 · Work in practice</span>
     <h2>Project experience, built hands-on.</h2>
     <p class="section-intro">The portfolio currently documents practical projects rather than employment history or awards. These are the areas represented by that work.</p>
     <div class="experience-stream">
@@ -798,11 +823,42 @@ View Code
     </div>
 </section>
 
+<section class="section milestones" id="achievements" aria-labelledby="achievements-title">
+    <header class="milestones-heading">
+        <div>
+            <span class="eyebrow">Gallery 06 · Verifiable milestones</span>
+            <h2 id="achievements-title">Achievements<br><span>in practice.</span></h2>
+        </div>
+        <p class="section-intro">A record of documented learning and work—not a list of invented awards, metrics, or credentials.</p>
+    </header>
+    <ol class="milestone-list">
+        <li class="milestone-item">
+            <span class="milestone-index">01 / ACADEMIC FOUNDATION</span>
+            <h3>BS Computer Science</h3>
+            <p>University of the Punjab · Lahore</p>
+            <a href="#education">Academic background <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="milestone-item">
+            <span class="milestone-index">02 / COLLABORATIVE FINAL YEAR PROJECT</span>
+            <h3>Smart Navigation</h3>
+            <p>An Android project combining GPS guidance and YOLO-based object detection for assistive navigation.</p>
+            <a href="smart_navigation.html">Project notes <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="milestone-item">
+            <span class="milestone-index">03 / LIVE DIGITAL WORK</span>
+            <h3>JS Feeds &amp; Fodders</h3>
+            <p>A live business website with product discovery and online ordering options.</p>
+            <a href="https://drabdulbasitjs.com/" target="_blank" rel="noopener noreferrer">Visit the website <span aria-hidden="true">↗</span></a>
+        </li>
+    </ol>
+    <p class="milestones-note">Only items documented in this portfolio are shown. No formal awards, certifications, or publications are currently listed.</p>
+</section>
+
 <!-- CONTACT SECTION -->
 <section class="section contact" id="contact">
-    <span class="eyebrow">11 — Start a conversation</span>
-    <h2>Let’s make something meaningful.</h2>
-    <p>Want to get in touch? Fill the form below or use one of the direct contact buttons!</p>
+    <span class="eyebrow">The exit · Leave a note</span>
+    <h2>Every good visit<br>begins another conversation.</h2>
+    <p>Thank you for exploring the collection. Get in touch directly or leave a message to continue the conversation.</p>
 
     <!-- Contact Form -->
     <form action="mailto:asmaahmadcsf22@gmail.com" method="post" enctype="text/plain" class="contact-form">
