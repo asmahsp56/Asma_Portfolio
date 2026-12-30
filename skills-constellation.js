@@ -3,7 +3,7 @@ const categories = [
     id: 'programming',
     title: 'Programming',
     icon: 'fa-solid fa-code',
-    color: 0x64e6c2,
+    color: 0xa78752,
     description: 'Programming languages listed in Asma’s technical skill set.',
     technologies: [
       ['Python', 'fa-brands fa-python'],
@@ -21,7 +21,7 @@ const categories = [
     id: 'ai',
     title: 'Artificial Intelligence & Machine Learning',
     icon: 'fa-solid fa-brain',
-    color: 0xa5f3dc,
+    color: 0xd1bc91,
     description: 'Core AI, machine-learning, and data-science methods listed in the portfolio.',
     technologies: [
       ['Artificial Intelligence', 'fa-solid fa-brain'],
@@ -41,7 +41,7 @@ const categories = [
     id: 'vision',
     title: 'Computer Vision',
     icon: 'fa-solid fa-eye',
-    color: 0x64e6c2,
+    color: 0xa78752,
     description: 'Vision, detection, and text-extraction technologies represented in Asma’s projects.',
     technologies: [
       ['Computer Vision', 'fa-solid fa-eye'],
@@ -59,7 +59,7 @@ const categories = [
     id: 'applications',
     title: 'Web & Application Development',
     icon: 'fa-solid fa-cubes',
-    color: 0xa5f3dc,
+    color: 0xd1bc91,
     description: 'Web, mobile, enterprise, and XR technologies listed in the portfolio.',
     technologies: [
       ['HTML5', 'fa-brands fa-html5'],
@@ -86,7 +86,7 @@ const categories = [
     id: 'generative',
     title: 'Generative AI & NLP',
     icon: 'fa-solid fa-wand-magic-sparkles',
-    color: 0x64e6c2,
+    color: 0xa78752,
     description: 'Generative models, language technologies, and retrieval concepts listed in the portfolio.',
     technologies: [
       ['Generative AI', 'fa-solid fa-wand-magic-sparkles'],
@@ -106,7 +106,7 @@ const categories = [
     id: 'tools',
     title: 'Databases & Development Tools',
     icon: 'fa-solid fa-database',
-    color: 0xa5f3dc,
+    color: 0xd1bc91,
     description: 'Database systems and development tools listed in Asma’s technical skill set.',
     technologies: [
       ['SQL', 'fa-solid fa-database'],
@@ -201,20 +201,20 @@ if (stage && canvas && nodeButtons.length === categories.length && panelTitle &&
           const camera = new THREE.PerspectiveCamera(44, 1, 0.1, 60);
           const universe = new THREE.Group();
           scene.add(universe);
-          scene.add(new THREE.AmbientLight(0x8ddfca, 1.5));
+          scene.add(new THREE.AmbientLight(0xd1bc91, 1.5));
 
-          const violetLight = new THREE.PointLight(0x64e6c2, 34, 11);
+          const violetLight = new THREE.PointLight(0xa78752, 24, 11);
           violetLight.position.set(-2.2, 2.8, 4);
           scene.add(violetLight);
-          const roseLight = new THREE.PointLight(0xa5f3dc, 40, 10);
+          const roseLight = new THREE.PointLight(0xd1bc91, 28, 10);
           roseLight.position.set(3.2, -2.4, 1.4);
           scene.add(roseLight);
 
           const core = new THREE.Mesh(
             new THREE.SphereGeometry(0.78, 28, 20),
             new THREE.MeshStandardMaterial({
-              color: 0x142d35,
-              emissive: 0x1d6656,
+              color: 0x432b32,
+              emissive: 0x55323b,
               emissiveIntensity: 1.05,
               metalness: 0.58,
               roughness: 0.38
@@ -223,19 +223,19 @@ if (stage && canvas && nodeButtons.length === categories.length && panelTitle &&
           universe.add(core);
           const coreShell = new THREE.LineSegments(
             new THREE.WireframeGeometry(new THREE.SphereGeometry(0.9, 18, 12)),
-            new THREE.LineBasicMaterial({ color: 0x64e6c2, transparent: true, opacity: 0.34 })
+            new THREE.LineBasicMaterial({ color: 0xa78752, transparent: true, opacity: 0.34 })
           );
           universe.add(coreShell);
 
           const coreOrbitA = new THREE.Mesh(
             new THREE.TorusGeometry(1.05, 0.008, 5, 96),
-            new THREE.MeshBasicMaterial({ color: 0x64e6c2, transparent: true, opacity: 0.36 })
+            new THREE.MeshBasicMaterial({ color: 0xa78752, transparent: true, opacity: 0.36 })
           );
           coreOrbitA.rotation.set(1.05, 0.28, 0.2);
           universe.add(coreOrbitA);
           const coreOrbitB = new THREE.Mesh(
             new THREE.TorusGeometry(1.19, 0.005, 5, 96),
-            new THREE.MeshBasicMaterial({ color: 0xa5f3dc, transparent: true, opacity: 0.25 })
+            new THREE.MeshBasicMaterial({ color: 0xd1bc91, transparent: true, opacity: 0.25 })
           );
           coreOrbitB.rotation.set(1.75, 0.65, 0.48);
           universe.add(coreOrbitB);
@@ -317,7 +317,7 @@ if (stage && canvas && nodeButtons.length === categories.length && panelTitle &&
           const connections = new THREE.LineSegments(
             connectionGeometry,
             new THREE.LineBasicMaterial({
-              color: 0x64e6c2,
+              color: 0xa78752,
               transparent: true,
               opacity: 0.42,
               blending: THREE.AdditiveBlending
