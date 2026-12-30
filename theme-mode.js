@@ -34,7 +34,17 @@
     else button.textContent = `◐ ${nextTheme[0].toUpperCase()}${nextTheme.slice(1)} mode`;
 
     const themeColor = document.querySelector('meta[name="theme-color"]');
-    if (themeColor) themeColor.content = body.dataset.theme === 'light' ? '#F3F8F5' : '#091A20';
+    if (themeColor) {
+      if (
+        body.classList.contains('museum-home') ||
+        body.classList.contains('project-page') ||
+        body.classList.contains('journal-page')
+      ) {
+        themeColor.content = body.dataset.theme === 'light' ? '#F5EFE5' : '#211C1D';
+      } else {
+        themeColor.content = body.dataset.theme === 'light' ? '#F3F8F5' : '#091A20';
+      }
+    }
   }
 
   updateThemeButton();
