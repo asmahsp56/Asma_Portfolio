@@ -2,13 +2,24 @@
   const body = document.body;
   const storageKey = 'portfolio-theme';
   const allowedThemes = ['dark', 'light'];
-  let theme = allowedThemes.includes(body.dataset.theme) ? body.dataset.theme : 'dark';
+  const museumPalettePage = (
+    body.classList.contains('museum-home') ||
+    body.classList.contains('project-page') ||
+    body.classList.contains('journal-page')
+  );
+  let theme = museumPalettePage
+    ? 'light'
+    : allowedThemes.includes(body.dataset.theme)
+      ? body.dataset.theme
+      : 'dark';
 
-  try {
-    const storedTheme = window.localStorage.getItem(storageKey);
-    if (allowedThemes.includes(storedTheme)) theme = storedTheme;
-  } catch (error) {
-    console.warn('Theme preference could not be read; using the current page theme.', error);
+  if (!museumPalettePage) {
+    try {
+      const storedTheme = window.localStorage.getItem(storageKey);
+      if (allowedThemes.includes(storedTheme)) theme = storedTheme;
+    } catch (error) {
+      console.warn('Theme preference could not be read; using the current page theme.', error);
+    }
   }
 
   body.dataset.theme = theme;
@@ -35,11 +46,7 @@
 
     const themeColor = document.querySelector('meta[name="theme-color"]');
     if (themeColor) {
-      if (
-        body.classList.contains('museum-home') ||
-        body.classList.contains('project-page') ||
-        body.classList.contains('journal-page')
-      ) {
+      if (museumPalettePage) {
         themeColor.content = body.dataset.theme === 'light' ? '#F5EFE5' : '#211C1D';
       } else {
         themeColor.content = body.dataset.theme === 'light' ? '#F3F8F5' : '#091A20';
@@ -50,10 +57,12 @@
   updateThemeButton();
   button.addEventListener('click', () => {
     body.dataset.theme = body.dataset.theme === 'dark' ? 'light' : 'dark';
-    try {
-      window.localStorage.setItem(storageKey, body.dataset.theme);
-    } catch (error) {
-      console.warn('Theme preference could not be saved.', error);
+    if (!museumPalettePage) {
+      try {
+        window.localStorage.setItem(storageKey, body.dataset.theme);
+      } catch (error) {
+        console.warn('Theme preference could not be saved.', error);
+      }
     }
     updateThemeButton();
   });
